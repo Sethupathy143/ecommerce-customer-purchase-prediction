@@ -1,0 +1,1201 @@
+CustomerID,Age,Gender,DeviceType,TrafficSource,PagesViewed,BrowsingMinutes,ProductsViewed,CartItems,PreviousOrders,DiscountUsed,Membership,Purchase
+ECOM0001,22.0,Female,Mobile,Paid Ads,6,6.2,8,1,3,No,Basic,Yes
+ECOM0002,55.0,Male,Desktop,Email,3,4.3,4,1,0,No,Silver,Yes
+ECOM0003,49.0,Male,Mobile,Organic,5,7.7,3,2,2,No,Basic,Yes
+ECOM0004,39.0,Male,Desktop,Paid Ads,4,19.9,2,0,1,No,Gold,No
+ECOM0005,38.0,Male,Desktop,Organic,4,12.0,7,0,1,No,Basic,Yes
+ECOM0006,59.0,Male,Desktop,Paid Ads,5,4.0,3,4,1,No,Basic,Yes
+ECOM0007,22.0,Male,Mobile,Email,5,9.8,4,2,2,No,Gold,Yes
+ECOM0008,51.0,Female,Mobile,Organic,4,10.0,4,1,3,No,Silver,No
+ECOM0009,27.0,Male,Mobile,Organic,10,11.1,4,1,3,No,Basic,Yes
+ECOM0010,22.0,Female,Mobile,Paid Ads,3,11.7,4,3,2,No,Silver,Yes
+ECOM0011,43.0,Male,Mobile,Social Media,5,3.3,6,0,4,No,Gold,No
+ECOM0012,64.0,Male,Mobile,Direct,3,3.8,2,1,1,Yes,Basic,No
+ECOM0013,53.0,Male,Desktop,Paid Ads,10,9.3,5,0,2,Yes,Basic,No
+ECOM0014,54.0,Other,Mobile,Paid Ads,9,4.4,5,1,2,No,Basic,No
+ECOM0015,52.0,Female,Desktop,Organic,5,3.1,2,2,1,No,Gold,No
+ECOM0016,55.0,Male,Mobile,Paid Ads,5,5.2,4,2,5,No,Basic,Yes
+ECOM0017,42.0,Male,Desktop,Direct,6,6.8,4,0,2,No,Basic,Yes
+ECOM0018,24.0,Female,Mobile,Organic,5,3.3,8,1,0,No,Basic,No
+ECOM0019,58.0,Female,Mobile,Social Media,8,9.0,4,2,3,No,Basic,Yes
+ECOM0020,39.0,Female,Mobile,Organic,7,1.4,5,0,3,Yes,Basic,No
+ECOM0021,42.0,Male,Desktop,Social Media,3,4.7,2,1,0,Yes,Basic,No
+ECOM0022,35.0,Female,Mobile,Paid Ads,9,5.0,5,0,3,Yes,Basic,Yes
+ECOM0023,26.0,Other,Mobile,Social Media,3,1.9,2,0,0,No,Basic,No
+ECOM0024,62.0,Female,Mobile,Email,6,23.0,5,0,2,Yes,Basic,Yes
+ECOM0025,55.0,Other,Desktop,Social Media,4,4.9,6,1,0,Yes,Basic,Yes
+ECOM0026,48.0,Female,Mobile,,4,8.8,5,1,0,No,Basic,No
+ECOM0027,37.0,Male,Mobile,Organic,8,4.3,7,1,4,Yes,Silver,Yes
+ECOM0028,57.0,Female,Mobile,Direct,5,1.9,7,0,1,No,Basic,No
+ECOM0029,44.0,Male,Desktop,Email,9,1.9,3,3,3,No,Basic,Yes
+ECOM0030,39.0,Male,Mobile,Social Media,6,3.1,3,1,1,Yes,Basic,No
+ECOM0031,39.0,Male,Mobile,Paid Ads,5,4.4,9,1,3,No,Silver,Yes
+ECOM0032,28.0,Male,Tablet,Organic,6,1.5,3,1,3,Yes,Silver,Yes
+ECOM0033,22.0,Female,Mobile,Organic,7,2.3,7,0,1,Yes,Gold,No
+ECOM0034,44.0,Female,Mobile,Organic,6,23.8,5,0,1,Yes,Basic,No
+ECOM0035,60.0,Female,Mobile,Direct,6,5.9,1,0,3,No,Basic,No
+ECOM0036,21.0,Female,Mobile,Paid Ads,5,3.1,4,2,2,No,Basic,No
+ECOM0037,59.0,Male,Mobile,Email,7,1.6,9,0,0,No,Basic,Yes
+ECOM0038,57.0,Male,Mobile,Organic,3,2.0,3,0,1,No,Gold,No
+ECOM0039,31.0,Male,Desktop,Organic,4,6.8,3,0,0,Yes,Basic,No
+ECOM0040,48.0,Male,Desktop,Email,1,13.3,4,1,2,No,Silver,No
+ECOM0041,25.0,Male,Mobile,Social Media,5,8.2,3,4,2,No,Gold,Yes
+ECOM0042,54.0,Male,Mobile,Direct,4,1.7,5,1,1,Yes,Silver,Yes
+ECOM0043,51.0,Female,Mobile,Paid Ads,3,6.8,1,1,0,Yes,Basic,No
+ECOM0044,35.0,Female,Tablet,Social Media,8,16.0,11,1,2,Yes,Gold,Yes
+ECOM0045,21.0,Male,Mobile,Paid Ads,3,5.1,3,1,4,Yes,Basic,No
+ECOM0046,64.0,Male,Desktop,Direct,7,8.2,5,0,4,Yes,Basic,No
+ECOM0047,39.0,Female,Mobile,Social Media,6,5.3,6,0,3,Yes,Basic,No
+ECOM0048,60.0,Male,Desktop,Paid Ads,4,9.5,4,1,2,No,Gold,Yes
+ECOM0049,50.0,Male,Mobile,Direct,7,3.5,6,2,0,No,Silver,No
+ECOM0050,55.0,Female,Desktop,Organic,6,0.5,9,3,2,No,Basic,Yes
+ECOM0051,54.0,Female,Mobile,Direct,5,2.4,1,1,2,No,Silver,Yes
+ECOM0052,27.0,Male,Desktop,Organic,9,4.6,6,3,1,No,Basic,No
+ECOM0053,35.0,Male,Mobile,Paid Ads,6,6.3,3,2,2,No,Silver,Yes
+ECOM0054,40.0,Female,Desktop,Paid Ads,5,4.8,2,2,1,No,Basic,No
+ECOM0055,41.0,Male,Desktop,Email,4,4.7,4,0,0,No,Basic,No
+ECOM0056,20.0,Female,Tablet,Email,5,13.3,9,1,1,No,Basic,Yes
+ECOM0057,44.0,Male,Mobile,Email,6,2.8,3,1,3,No,Gold,No
+ECOM0058,25.0,Female,Mobile,Organic,4,6.8,4,2,3,Yes,Gold,Yes
+ECOM0059,53.0,Male,Mobile,Organic,5,1.8,2,2,0,No,Basic,No
+ECOM0060,50.0,Female,Mobile,Organic,10,10.9,4,1,4,Yes,Basic,No
+ECOM0061,62.0,Female,Mobile,Email,5,8.1,2,1,2,Yes,Basic,No
+ECOM0062,53.0,Male,Tablet,Social Media,5,23.5,5,2,0,No,Silver,Yes
+ECOM0063,35.0,Female,Tablet,Organic,4,2.7,1,1,3,No,Basic,No
+ECOM0064,64.0,Female,Mobile,Direct,6,19.0,5,0,0,Yes,Basic,Yes
+ECOM0065,37.0,Female,Desktop,Social Media,2,3.0,2,3,3,Yes,Basic,Yes
+ECOM0066,33.0,Male,Desktop,Social Media,6,5.1,6,0,3,No,Basic,Yes
+ECOM0067,61.0,Male,Desktop,Social Media,6,2.1,6,0,1,Yes,Gold,No
+ECOM0068,35.0,Other,Mobile,Organic,5,23.3,2,1,1,No,Basic,Yes
+ECOM0069,21.0,Female,Mobile,Paid Ads,6,9.0,2,2,1,No,Basic,No
+ECOM0070,40.0,Female,Desktop,Social Media,4,9.0,4,2,2,No,Basic,Yes
+ECOM0071,56.0,Female,Mobile,Organic,13,3.3,5,2,1,Yes,Basic,Yes
+ECOM0072,27.0,Male,Mobile,Direct,5,0.6,8,3,3,No,Basic,Yes
+ECOM0073,40.0,Other,Tablet,Paid Ads,10,4.9,6,0,1,No,Basic,Yes
+ECOM0074,24.0,Male,Tablet,Paid Ads,7,4.2,5,1,3,Yes,Silver,No
+ECOM0075,50.0,Male,Desktop,Direct,5,1.1,5,0,1,No,Basic,No
+ECOM0076,40.0,Female,Desktop,Direct,7,5.2,3,1,2,No,Basic,No
+ECOM0077,33.0,Male,Mobile,Social Media,4,6.8,8,2,1,Yes,Basic,No
+ECOM0078,28.0,Male,Mobile,Email,5,9.4,4,1,2,No,Basic,No
+ECOM0079,45.0,Female,Mobile,Email,5,0.7,6,0,0,No,Basic,No
+ECOM0080,50.0,Female,Mobile,Organic,1,2.2,4,1,1,No,Silver,Yes
+ECOM0081,63.0,Female,Mobile,Organic,3,3.4,4,1,5,No,Basic,No
+ECOM0082,38.0,Female,Desktop,Organic,8,13.7,6,1,3,Yes,Silver,Yes
+ECOM0083,25.0,Female,Mobile,Paid Ads,5,13.6,5,1,3,No,Basic,Yes
+ECOM0084,57.0,Female,Desktop,Paid Ads,6,8.6,7,1,4,No,Basic,Yes
+ECOM0085,48.0,Male,Mobile,Paid Ads,7,5.1,8,2,4,Yes,Basic,Yes
+ECOM0086,51.0,Female,Mobile,Social Media,3,14.3,3,2,1,No,Silver,Yes
+ECOM0087,22.0,Female,Mobile,Organic,4,7.9,4,2,1,No,Basic,Yes
+ECOM0088,32.0,Male,Mobile,Social Media,4,13.8,3,4,1,No,Silver,No
+ECOM0089,54.0,Male,Desktop,Email,10,8.9,4,0,0,Yes,Basic,Yes
+ECOM0090,57.0,Male,Mobile,Direct,10,1.3,5,2,0,Yes,Basic,Yes
+ECOM0091,38.0,Female,Mobile,Direct,4,0.6,2,0,2,No,Basic,No
+ECOM0092,56.0,Male,Desktop,Direct,3,4.7,5,0,0,No,Basic,No
+ECOM0093,58.0,Female,Mobile,Direct,7,11.8,3,0,0,No,Basic,No
+ECOM0094,36.0,Female,Mobile,Direct,6,4.2,5,1,0,No,Basic,No
+ECOM0095,61.0,Male,Mobile,Social Media,4,16.2,2,2,2,No,Basic,Yes
+ECOM0096,31.0,Male,Mobile,Organic,7,11.1,4,1,1,Yes,Basic,No
+ECOM0097,29.0,Male,Desktop,Organic,5,15.2,3,1,2,No,Silver,Yes
+ECOM0098,50.0,Male,Mobile,,4,4.8,5,0,0,No,Silver,No
+ECOM0099,48.0,Male,Mobile,Organic,4,2.9,3,2,1,No,Basic,No
+ECOM0100,24.0,Female,Mobile,Organic,5,2.5,6,1,0,Yes,Basic,Yes
+ECOM0101,57.0,Female,Mobile,Direct,8,9.5,3,0,2,No,Basic,No
+ECOM0102,27.0,Female,Mobile,Organic,9,1.4,10,0,1,No,Basic,No
+ECOM0103,56.0,Female,Desktop,Direct,5,1.5,4,3,2,No,Basic,No
+ECOM0104,18.0,Male,Mobile,Paid Ads,2,4.0,4,2,4,Yes,Basic,No
+ECOM0105,56.0,Female,Mobile,Paid Ads,3,7.7,3,3,2,No,Basic,Yes
+ECOM0106,55.0,Male,Mobile,Paid Ads,10,3.4,2,1,1,Yes,Basic,No
+ECOM0107,55.0,Male,Mobile,Social Media,4,13.6,6,2,2,Yes,Basic,Yes
+ECOM0108,49.0,Male,Mobile,Paid Ads,5,15.4,3,0,0,No,Basic,No
+ECOM0109,40.0,Female,Desktop,Organic,6,0.5,4,1,3,No,Basic,Yes
+ECOM0110,51.0,Female,Desktop,Direct,9,9.0,5,2,0,No,Basic,No
+ECOM0111,31.0,Other,Mobile,Social Media,4,4.2,4,3,1,Yes,Silver,Yes
+ECOM0112,55.0,Male,Mobile,Organic,7,12.2,5,1,0,Yes,Basic,Yes
+ECOM0113,44.0,Male,Desktop,Paid Ads,7,9.2,8,2,2,No,Basic,Yes
+ECOM0114,40.0,Male,Mobile,Paid Ads,7,7.4,4,0,1,Yes,Silver,Yes
+ECOM0115,42.0,Male,Mobile,Social Media,2,5.9,3,1,2,No,Basic,No
+ECOM0116,45.0,Female,Mobile,Email,6,1.5,2,0,2,Yes,Basic,Yes
+ECOM0117,19.0,Male,Desktop,Organic,4,25.7,1,0,2,Yes,Silver,Yes
+ECOM0118,24.0,Female,Desktop,Paid Ads,6,2.2,2,1,2,No,Silver,Yes
+ECOM0119,29.0,Male,Mobile,Organic,4,19.2,5,3,3,Yes,Gold,Yes
+ECOM0120,23.0,Male,,Organic,7,10.5,4,1,1,No,Gold,Yes
+ECOM0121,39.0,Male,Mobile,Organic,6,4.4,2,1,0,No,Silver,No
+ECOM0122,50.0,Female,Mobile,Social Media,8,3.9,4,0,1,Yes,Basic,No
+ECOM0123,49.0,Female,Mobile,Social Media,7,1.5,3,0,1,No,Basic,No
+ECOM0124,40.0,Male,Mobile,Social Media,7,6.7,5,1,0,No,Basic,No
+ECOM0125,59.0,Female,Mobile,Organic,8,1.4,3,0,2,No,Basic,No
+ECOM0126,45.0,Female,Mobile,Organic,7,14.1,9,1,1,Yes,Gold,Yes
+ECOM0127,21.0,Female,Mobile,Email,4,8.0,3,1,0,No,Basic,Yes
+ECOM0128,54.0,Female,Desktop,Organic,9,6.4,3,1,3,No,Gold,Yes
+ECOM0129,45.0,Female,Mobile,Paid Ads,6,7.0,6,0,2,Yes,Basic,Yes
+ECOM0130,48.0,Male,Mobile,Direct,8,8.2,2,2,0,Yes,Basic,Yes
+ECOM0131,45.0,Female,Desktop,Social Media,6,5.0,4,1,0,Yes,Silver,No
+ECOM0132,44.0,Female,Mobile,Direct,11,5.6,2,0,2,Yes,Basic,No
+ECOM0133,22.0,Female,Desktop,Organic,6,20.5,5,1,0,Yes,Basic,Yes
+ECOM0134,44.0,Female,Desktop,Organic,5,13.2,3,2,0,No,Basic,Yes
+ECOM0135,56.0,Female,Desktop,Paid Ads,2,10.2,3,2,4,No,Basic,Yes
+ECOM0136,32.0,Male,Mobile,Paid Ads,3,4.4,7,2,2,No,Basic,No
+ECOM0137,46.0,Female,Mobile,Direct,6,0.9,3,2,2,Yes,Silver,Yes
+ECOM0138,19.0,Female,Mobile,Organic,7,9.4,3,3,3,Yes,Gold,Yes
+ECOM0139,34.0,Female,Mobile,Paid Ads,4,7.0,5,0,0,No,Silver,Yes
+ECOM0140,38.0,Female,Mobile,Social Media,5,5.5,5,1,1,No,Silver,No
+ECOM0141,65.0,Female,Mobile,Social Media,6,6.2,2,2,1,No,Silver,No
+ECOM0142,28.0,Female,Mobile,Organic,7,2.3,2,0,3,Yes,Basic,No
+ECOM0143,31.0,Male,Mobile,Direct,6,3.0,6,1,3,Yes,Silver,Yes
+ECOM0144,37.0,Female,Mobile,Organic,5,13.2,4,0,0,No,Silver,No
+ECOM0145,65.0,Male,Desktop,Paid Ads,10,0.6,4,0,2,Yes,Basic,Yes
+ECOM0146,58.0,Female,Desktop,Email,5,12.0,3,0,1,Yes,Basic,Yes
+ECOM0147,19.0,Female,Mobile,Paid Ads,2,16.6,7,2,1,Yes,Silver,Yes
+ECOM0148,29.0,Female,Desktop,Paid Ads,4,9.2,4,2,0,Yes,Gold,Yes
+ECOM0149,57.0,Male,Mobile,Direct,6,8.9,4,0,3,No,Gold,Yes
+ECOM0150,20.0,Male,Desktop,Organic,6,3.0,6,0,0,No,Basic,No
+ECOM0151,59.0,Female,Tablet,Organic,6,3.4,4,0,1,No,Silver,No
+ECOM0152,31.0,Female,Mobile,Email,6,4.7,1,3,3,No,Basic,Yes
+ECOM0153,62.0,Female,Desktop,Social Media,4,1.9,2,3,5,No,Silver,Yes
+ECOM0154,32.0,Female,Tablet,Organic,7,3.2,5,0,3,No,Silver,Yes
+ECOM0155,38.0,Male,Desktop,Organic,7,7.0,6,2,1,No,Gold,No
+ECOM0156,49.0,Female,Tablet,Social Media,6,4.5,4,0,1,No,Gold,Yes
+ECOM0157,24.0,Female,Mobile,Organic,9,7.4,4,1,1,No,Basic,Yes
+ECOM0158,44.0,Male,Mobile,Organic,10,13.2,5,0,2,Yes,Gold,Yes
+ECOM0159,42.0,Female,Desktop,Direct,6,7.4,3,2,0,No,Silver,Yes
+ECOM0160,55.0,Female,Mobile,Social Media,7,9.0,7,0,1,No,Basic,No
+ECOM0161,65.0,Male,Mobile,Direct,6,1.4,9,1,1,No,Basic,Yes
+ECOM0162,49.0,Female,Mobile,Direct,4,13.0,1,0,4,No,Silver,No
+ECOM0163,37.0,Female,Mobile,Organic,6,1.3,3,2,2,No,Basic,Yes
+ECOM0164,37.0,Female,Mobile,Paid Ads,5,4.2,3,1,1,No,Basic,No
+ECOM0165,38.0,Male,Desktop,Email,4,2.4,6,0,2,Yes,Basic,No
+ECOM0166,57.0,Female,Mobile,Paid Ads,9,0.9,2,1,2,No,Basic,Yes
+ECOM0167,33.0,Female,Desktop,Organic,4,7.1,5,2,0,Yes,Basic,No
+ECOM0168,26.0,Female,Desktop,Organic,2,9.6,8,2,4,No,Silver,No
+ECOM0169,34.0,Female,Mobile,Organic,7,16.9,3,3,2,No,Basic,Yes
+ECOM0170,19.0,Male,Mobile,Email,6,7.9,2,4,2,No,Silver,Yes
+ECOM0171,23.0,Female,Mobile,Direct,5,3.2,2,0,0,No,Basic,No
+ECOM0172,22.0,Male,Tablet,Paid Ads,3,4.4,5,1,0,Yes,Silver,No
+ECOM0173,55.0,Male,Desktop,Paid Ads,1,1.1,3,0,3,No,Basic,Yes
+ECOM0174,52.0,Male,Mobile,Direct,5,4.8,8,1,3,Yes,Silver,Yes
+ECOM0175,51.0,Female,Mobile,Paid Ads,4,6.3,5,0,4,Yes,Silver,Yes
+ECOM0176,40.0,Male,Mobile,Organic,10,9.3,3,1,1,No,Gold,Yes
+ECOM0177,52.0,Male,Mobile,Direct,5,11.1,2,1,4,No,Basic,Yes
+ECOM0178,25.0,Female,Tablet,Social Media,4,9.1,2,1,3,Yes,Basic,No
+ECOM0179,61.0,Male,Desktop,Organic,3,2.9,6,0,0,No,Basic,No
+ECOM0180,42.0,Male,Mobile,Email,6,2.2,7,2,2,Yes,Basic,Yes
+ECOM0181,63.0,Female,Desktop,Direct,3,10.5,4,0,2,No,Basic,Yes
+ECOM0182,25.0,Male,Mobile,Organic,3,0.9,6,1,2,Yes,Basic,Yes
+ECOM0183,41.0,Female,Desktop,Email,3,22.4,8,1,0,Yes,Basic,No
+ECOM0184,51.0,Male,Mobile,Organic,4,3.4,3,1,1,No,Basic,No
+ECOM0185,41.0,Other,Mobile,Organic,6,14.2,2,0,0,No,Basic,No
+ECOM0186,39.0,Female,Desktop,Organic,5,4.0,4,0,2,No,Basic,No
+ECOM0187,25.0,Male,Mobile,Paid Ads,5,9.7,6,1,2,No,Silver,Yes
+ECOM0188,36.0,Female,Desktop,Direct,5,2.3,5,1,3,No,Basic,No
+ECOM0189,29.0,Male,Tablet,Organic,4,6.6,1,0,3,No,Basic,No
+ECOM0190,32.0,Male,,Social Media,9,1.2,6,2,3,No,Basic,Yes
+ECOM0191,50.0,Female,Mobile,Organic,4,8.2,7,0,0,No,Silver,No
+ECOM0192,48.0,Female,Desktop,Organic,13,2.2,7,0,2,No,Silver,Yes
+ECOM0193,47.0,Female,Mobile,Email,7,2.6,3,1,1,Yes,Basic,Yes
+ECOM0194,35.0,Female,Mobile,Paid Ads,9,4.6,3,1,2,Yes,Basic,No
+ECOM0195,64.0,Female,Mobile,Paid Ads,5,5.3,4,0,0,No,Silver,Yes
+ECOM0196,22.0,Female,Desktop,Social Media,5,9.3,3,1,1,No,Silver,Yes
+ECOM0197,34.0,Female,Mobile,,6,8.6,2,1,2,No,Basic,Yes
+ECOM0198,23.0,Female,Mobile,Organic,6,7.1,3,0,1,No,Basic,No
+ECOM0199,34.0,Male,Desktop,Organic,5,11.9,3,0,3,No,Basic,No
+ECOM0200,64.0,Male,Mobile,Direct,3,8.5,3,1,0,No,Silver,No
+ECOM0201,35.0,Male,Desktop,Paid Ads,8,8.9,4,0,1,No,Basic,No
+ECOM0202,61.0,Female,Mobile,Direct,7,2.5,7,1,1,Yes,Silver,No
+ECOM0203,41.0,Male,Tablet,Direct,5,12.6,5,0,1,No,Silver,No
+ECOM0204,51.0,Male,Desktop,Paid Ads,5,11.5,5,0,1,Yes,Silver,No
+ECOM0205,39.0,Female,Mobile,Direct,12,7.4,7,1,0,Yes,Gold,Yes
+ECOM0206,30.0,Female,Desktop,Social Media,9,11.2,2,3,0,No,Basic,No
+ECOM0207,54.0,Male,Mobile,Organic,6,6.2,4,3,0,Yes,Silver,Yes
+ECOM0208,64.0,Female,Mobile,Organic,7,17.5,4,3,2,No,Silver,Yes
+ECOM0209,30.0,Male,Mobile,Organic,4,6.9,2,3,2,No,Silver,Yes
+ECOM0210,55.0,Other,Desktop,Organic,9,6.1,3,1,1,No,Basic,No
+ECOM0211,30.0,Female,Mobile,Social Media,4,8.5,4,0,4,Yes,Basic,Yes
+ECOM0212,52.0,Female,Mobile,Paid Ads,4,19.9,4,1,4,No,Gold,Yes
+ECOM0213,,Other,Mobile,Paid Ads,6,4.1,4,0,0,No,Basic,No
+ECOM0214,39.0,Male,Mobile,Email,6,8.1,2,4,0,No,Gold,Yes
+ECOM0215,53.0,Female,Mobile,Organic,7,4.3,6,0,1,No,Basic,No
+ECOM0216,31.0,Male,Mobile,Paid Ads,12,6.1,8,1,2,No,Basic,No
+ECOM0217,21.0,Male,Mobile,Social Media,5,3.1,5,1,1,No,Gold,No
+ECOM0218,22.0,Male,Mobile,Organic,10,8.7,7,0,2,No,Silver,Yes
+ECOM0219,39.0,Male,Mobile,Social Media,6,6.5,4,2,4,No,Basic,Yes
+ECOM0220,61.0,Female,Mobile,Social Media,4,11.1,2,2,0,Yes,Basic,Yes
+ECOM0221,24.0,Female,Desktop,Organic,4,13.2,3,2,1,No,Basic,Yes
+ECOM0222,39.0,Male,Mobile,Paid Ads,5,14.6,3,0,2,No,Basic,Yes
+ECOM0223,51.0,Female,Mobile,Paid Ads,5,4.5,5,1,3,Yes,Basic,No
+ECOM0224,27.0,Male,Mobile,Paid Ads,6,8.5,4,1,1,Yes,Basic,No
+ECOM0225,52.0,Male,Mobile,Organic,1,15.2,5,1,2,No,Basic,Yes
+ECOM0226,32.0,Female,Mobile,Paid Ads,7,3.1,8,2,3,Yes,Basic,No
+ECOM0227,56.0,Male,Desktop,Paid Ads,7,7.0,5,2,2,No,Gold,Yes
+ECOM0228,45.0,Female,Mobile,Organic,4,3.3,3,3,0,No,Silver,No
+ECOM0229,44.0,Male,Mobile,Paid Ads,4,19.7,3,2,4,No,Basic,Yes
+ECOM0230,26.0,Female,Mobile,Email,7,15.1,4,3,2,Yes,Gold,Yes
+ECOM0231,40.0,Male,Mobile,Social Media,6,9.6,2,2,2,No,Basic,Yes
+ECOM0232,59.0,Male,Mobile,Organic,5,9.5,4,2,3,Yes,Basic,Yes
+ECOM0233,18.0,Female,Mobile,Email,6,3.6,2,1,0,No,Basic,No
+ECOM0234,54.0,Male,Mobile,Organic,10,16.3,5,1,2,No,Gold,Yes
+ECOM0235,41.0,Male,Mobile,Organic,2,5.1,7,1,1,No,Basic,No
+ECOM0236,52.0,Male,Desktop,Organic,10,3.9,6,2,2,No,Basic,Yes
+ECOM0237,49.0,Male,Tablet,Direct,3,13.7,5,2,2,Yes,Gold,Yes
+ECOM0238,38.0,Other,Mobile,Social Media,7,4.8,1,4,1,Yes,Silver,Yes
+ECOM0239,32.0,Female,Mobile,Social Media,4,4.0,2,0,0,No,Silver,No
+ECOM0240,48.0,Male,Desktop,Social Media,5,11.5,3,0,2,Yes,Silver,No
+ECOM0241,24.0,Female,Mobile,Direct,3,2.4,2,1,2,No,,No
+ECOM0242,46.0,Male,Desktop,Email,9,9.7,3,0,3,No,Basic,No
+ECOM0243,22.0,Male,Desktop,Direct,8,7.1,6,1,1,No,Silver,Yes
+ECOM0244,49.0,Female,Desktop,Social Media,5,10.9,3,1,2,No,Basic,Yes
+ECOM0245,48.0,Female,Tablet,Organic,8,8.9,4,0,2,No,Basic,Yes
+ECOM0246,22.0,Male,Mobile,Email,7,27.9,2,2,0,No,Gold,Yes
+ECOM0247,54.0,Female,Mobile,Social Media,5,7.6,3,2,1,No,Basic,No
+ECOM0248,37.0,Male,Mobile,Paid Ads,6,,6,1,0,Yes,Basic,Yes
+ECOM0249,55.0,Female,Mobile,Direct,5,6.5,5,1,0,No,Basic,No
+ECOM0250,19.0,Male,Mobile,Social Media,5,8.9,2,3,2,No,Silver,No
+ECOM0251,26.0,Female,Tablet,Direct,4,19.0,3,1,1,No,Gold,No
+ECOM0252,41.0,Female,Mobile,Email,5,10.1,8,0,0,No,Basic,No
+ECOM0253,27.0,Male,Mobile,Organic,8,3.4,5,2,3,No,Basic,No
+ECOM0254,33.0,Male,Desktop,Email,3,45.0,2,1,1,No,Silver,Yes
+ECOM0255,49.0,Female,Mobile,Organic,6,12.9,4,1,2,No,Silver,No
+ECOM0256,24.0,Female,Mobile,Paid Ads,6,3.3,5,0,0,Yes,Basic,No
+ECOM0257,50.0,Male,Tablet,Organic,5,2.6,4,0,2,No,Basic,Yes
+ECOM0258,22.0,Male,Mobile,Social Media,10,2.1,3,0,0,No,Basic,No
+ECOM0259,26.0,Female,Mobile,Email,7,6.3,3,2,1,No,Basic,No
+ECOM0260,46.0,Male,Mobile,Organic,2,6.5,6,1,1,No,Silver,No
+ECOM0261,56.0,Male,Tablet,Organic,5,3.8,3,1,0,Yes,Basic,No
+ECOM0262,26.0,Male,Mobile,Paid Ads,6,1.9,4,0,1,Yes,Silver,No
+ECOM0263,32.0,Male,Mobile,Organic,5,2.6,3,3,1,No,Silver,Yes
+ECOM0264,62.0,Male,Mobile,Social Media,7,10.2,2,0,1,No,Silver,No
+ECOM0265,65.0,Female,Mobile,Social Media,7,5.2,2,0,1,No,Silver,Yes
+ECOM0266,,Male,Desktop,Organic,5,2.9,6,0,1,No,Basic,No
+ECOM0267,39.0,Male,Mobile,Organic,2,7.1,3,1,2,Yes,Basic,No
+ECOM0268,34.0,Male,Tablet,Paid Ads,10,8.1,6,0,0,No,Basic,Yes
+ECOM0269,47.0,Female,Mobile,Direct,11,8.7,4,0,0,No,Silver,No
+ECOM0270,46.0,Female,Mobile,Organic,7,6.9,4,0,1,No,Silver,No
+ECOM0271,32.0,Male,Desktop,Direct,6,6.1,2,1,3,No,Basic,No
+ECOM0272,19.0,Female,Mobile,Email,3,14.5,9,1,0,No,Silver,No
+ECOM0273,25.0,Other,Mobile,Paid Ads,7,2.7,3,2,0,No,Basic,No
+ECOM0274,64.0,Female,Desktop,Paid Ads,8,5.5,6,0,0,No,Basic,Yes
+ECOM0275,38.0,Male,Mobile,Paid Ads,5,1.1,8,2,1,No,Basic,Yes
+ECOM0276,41.0,Male,Mobile,Paid Ads,13,5.0,4,0,0,Yes,Gold,No
+ECOM0277,40.0,Female,Tablet,Email,8,7.4,5,0,0,No,Basic,No
+ECOM0278,55.0,Female,Mobile,Email,8,11.4,4,0,1,No,Basic,No
+ECOM0279,21.0,Male,Mobile,Social Media,7,1.1,4,2,2,Yes,Silver,Yes
+ECOM0280,,Male,Mobile,Organic,5,7.3,5,0,2,No,Basic,No
+ECOM0281,31.0,Female,Mobile,Paid Ads,5,20.9,6,0,1,Yes,Basic,Yes
+ECOM0282,41.0,Male,Mobile,Organic,7,9.1,2,0,1,No,Basic,No
+ECOM0283,50.0,Male,Desktop,Organic,7,2.3,8,1,4,No,Basic,Yes
+ECOM0284,41.0,Female,Mobile,Organic,8,5.0,6,6,2,No,Basic,Yes
+ECOM0285,39.0,Female,Desktop,Organic,5,9.4,3,0,1,No,Basic,No
+ECOM0286,63.0,Female,Mobile,Email,4,4.0,2,0,0,No,Silver,No
+ECOM0287,25.0,Female,Mobile,Email,5,7.9,5,2,1,Yes,Silver,Yes
+ECOM0288,45.0,Female,Mobile,Social Media,8,7.5,4,3,1,Yes,Gold,Yes
+ECOM0289,44.0,Female,Desktop,Organic,4,6.2,7,0,1,No,Basic,Yes
+ECOM0290,40.0,Male,Mobile,Social Media,5,2.1,6,1,0,No,Basic,No
+ECOM0291,,Female,Mobile,Social Media,7,3.6,4,1,3,Yes,Basic,No
+ECOM0292,30.0,Male,Desktop,Paid Ads,4,22.2,5,0,1,Yes,Basic,Yes
+ECOM0293,63.0,Female,Mobile,Email,6,4.7,2,1,3,No,Basic,No
+ECOM0294,33.0,Female,Mobile,Email,4,5.2,5,2,2,Yes,Basic,Yes
+ECOM0295,44.0,Male,Desktop,Email,3,5.2,4,1,3,No,Silver,Yes
+ECOM0296,42.0,Male,Mobile,Direct,7,11.3,4,0,2,No,Silver,No
+ECOM0297,58.0,Female,Mobile,Paid Ads,5,5.4,3,4,1,Yes,Basic,No
+ECOM0298,39.0,Female,Mobile,Email,7,6.3,4,1,1,Yes,Gold,Yes
+ECOM0299,31.0,Female,Mobile,Social Media,8,7.3,6,4,1,No,Basic,No
+ECOM0300,19.0,Male,Mobile,Organic,5,12.1,5,1,3,Yes,Gold,No
+ECOM0301,35.0,Female,Desktop,Direct,8,6.3,2,2,1,No,Silver,No
+ECOM0302,57.0,Female,Mobile,Social Media,4,6.8,4,1,1,Yes,Basic,Yes
+ECOM0303,18.0,Female,Desktop,Organic,7,4.1,4,2,4,No,Basic,Yes
+ECOM0304,61.0,Female,Desktop,Direct,6,8.0,3,0,1,No,Basic,No
+ECOM0305,44.0,Male,Mobile,Paid Ads,2,9.7,2,1,0,No,Silver,No
+ECOM0306,24.0,Male,Desktop,Organic,6,10.1,4,1,4,Yes,Basic,Yes
+ECOM0307,32.0,Male,Desktop,Organic,5,20.0,4,0,0,No,Silver,Yes
+ECOM0308,44.0,Female,Tablet,Organic,7,3.4,4,0,1,No,Basic,Yes
+ECOM0309,33.0,Female,Mobile,Email,7,6.5,3,4,3,Yes,Gold,Yes
+ECOM0310,23.0,Female,Mobile,Organic,8,5.4,5,0,5,No,Basic,Yes
+ECOM0311,49.0,Male,Mobile,Direct,8,17.8,4,0,2,No,Silver,No
+ECOM0312,50.0,Male,Mobile,Direct,3,10.4,2,1,1,Yes,Silver,No
+ECOM0313,23.0,Male,Mobile,Email,7,1.5,3,3,0,No,Basic,No
+ECOM0314,31.0,Other,Mobile,Email,3,3.8,5,3,0,No,Basic,No
+ECOM0315,29.0,Other,Mobile,Social Media,11,4.9,6,1,4,Yes,Basic,Yes
+ECOM0316,49.0,Male,Desktop,Organic,5,1.7,3,3,2,Yes,Silver,Yes
+ECOM0317,53.0,Female,Mobile,Paid Ads,2,6.9,2,2,2,No,Silver,No
+ECOM0318,52.0,Female,Mobile,Organic,8,4.3,4,0,1,Yes,Basic,No
+ECOM0319,63.0,Female,Mobile,Organic,6,20.6,3,2,2,Yes,Gold,Yes
+ECOM0320,54.0,Male,Mobile,Social Media,6,8.0,6,0,2,No,Gold,No
+ECOM0321,33.0,Female,Mobile,Organic,2,4.8,3,0,3,No,Silver,Yes
+ECOM0322,23.0,Male,Mobile,Social Media,7,2.9,4,0,0,Yes,Basic,No
+ECOM0323,47.0,Male,Mobile,Paid Ads,6,6.1,5,0,1,No,Basic,Yes
+ECOM0324,61.0,Male,Mobile,Paid Ads,3,16.8,3,1,1,No,Gold,Yes
+ECOM0325,64.0,Female,Mobile,Email,2,5.5,2,1,4,No,Silver,No
+ECOM0326,29.0,Female,Mobile,Direct,5,6.2,4,1,1,No,Silver,Yes
+ECOM0327,29.0,Female,Mobile,Social Media,3,13.2,3,2,1,Yes,Gold,Yes
+ECOM0328,19.0,Male,Mobile,Direct,3,7.8,3,3,0,Yes,Basic,No
+ECOM0329,24.0,Male,Mobile,Email,6,11.1,5,2,1,Yes,Silver,No
+ECOM0330,44.0,Male,Mobile,Organic,6,8.4,5,3,3,Yes,Silver,Yes
+ECOM0331,44.0,Female,Mobile,Direct,5,8.0,5,1,0,No,Silver,Yes
+ECOM0332,35.0,Female,Desktop,Organic,9,1.4,2,0,0,Yes,Silver,No
+ECOM0333,32.0,Female,Tablet,Organic,7,2.5,4,1,0,No,Basic,No
+ECOM0334,57.0,Male,Desktop,Organic,2,7.2,4,0,1,No,Basic,No
+ECOM0335,40.0,Male,Mobile,Social Media,4,3.1,4,1,2,No,Gold,Yes
+ECOM0336,56.0,Female,Mobile,Social Media,3,6.1,4,4,2,No,Silver,No
+ECOM0337,,Male,Mobile,Email,1,2.3,6,0,2,No,Basic,No
+ECOM0338,33.0,Female,Desktop,Direct,6,13.3,6,2,0,No,Gold,Yes
+ECOM0339,27.0,Male,Desktop,Social Media,5,3.4,3,1,4,No,Basic,Yes
+ECOM0340,63.0,Female,Desktop,Email,4,2.9,4,2,2,No,Basic,No
+ECOM0341,48.0,Female,Desktop,Social Media,11,1.9,2,3,0,Yes,Gold,Yes
+ECOM0342,31.0,Male,Mobile,Paid Ads,4,10.1,3,0,1,Yes,Silver,No
+ECOM0343,47.0,Female,Desktop,Organic,1,6.1,3,0,1,No,Gold,No
+ECOM0344,42.0,Female,Desktop,Organic,10,13.0,3,0,1,No,Gold,Yes
+ECOM0345,61.0,Female,Mobile,Email,9,4.2,1,0,1,Yes,Basic,Yes
+ECOM0346,30.0,Female,Desktop,Paid Ads,3,2.5,2,1,1,Yes,Basic,Yes
+ECOM0347,65.0,Male,Mobile,Paid Ads,8,5.9,1,0,4,No,Silver,Yes
+ECOM0348,62.0,Male,Tablet,Email,5,14.7,2,1,1,Yes,Basic,No
+ECOM0349,26.0,Male,Desktop,Paid Ads,4,1.4,3,0,0,No,Basic,No
+ECOM0350,25.0,Female,Mobile,Social Media,7,7.7,8,3,0,Yes,Basic,Yes
+ECOM0351,43.0,Male,Desktop,Organic,4,8.2,4,1,1,Yes,Basic,No
+ECOM0352,20.0,Female,Mobile,Organic,5,16.3,4,2,0,No,Basic,Yes
+ECOM0353,32.0,Female,Desktop,Organic,5,3.2,3,2,4,Yes,Basic,Yes
+ECOM0354,38.0,Female,Desktop,Social Media,5,1.3,4,0,1,Yes,Silver,No
+ECOM0355,64.0,Male,Mobile,Email,5,4.5,2,2,1,No,Basic,No
+ECOM0356,65.0,Male,Desktop,Social Media,7,11.0,3,0,1,No,Basic,No
+ECOM0357,25.0,Male,Mobile,Email,7,6.4,3,1,1,No,Basic,No
+ECOM0358,60.0,Male,Mobile,Email,6,8.8,5,2,0,No,Silver,No
+ECOM0359,22.0,Male,Mobile,Paid Ads,8,2.6,6,1,0,Yes,Basic,No
+ECOM0360,53.0,Male,Mobile,Paid Ads,5,5.2,2,1,0,No,Basic,No
+ECOM0361,58.0,Male,Mobile,Social Media,5,6.6,2,0,2,No,Silver,No
+ECOM0362,60.0,Female,Mobile,Social Media,3,1.6,4,2,0,Yes,Basic,No
+ECOM0363,28.0,Female,Mobile,Email,4,6.5,4,0,3,Yes,Basic,No
+ECOM0364,60.0,Female,Mobile,Email,3,4.8,5,2,1,No,Gold,No
+ECOM0365,23.0,Male,Desktop,Social Media,5,,3,2,3,Yes,Basic,No
+ECOM0366,42.0,Female,Mobile,Social Media,7,6.2,5,3,1,Yes,Basic,No
+ECOM0367,40.0,Male,Desktop,Paid Ads,12,16.9,4,2,1,No,Basic,Yes
+ECOM0368,33.0,Female,Mobile,Paid Ads,5,8.8,5,0,1,No,Silver,Yes
+ECOM0369,19.0,Male,Mobile,Organic,8,5.7,5,0,2,No,Gold,No
+ECOM0370,55.0,Female,Mobile,Social Media,8,15.3,2,2,1,Yes,Silver,Yes
+ECOM0371,34.0,Female,Mobile,Direct,6,2.3,5,1,1,No,Gold,No
+ECOM0372,49.0,Female,Mobile,Organic,8,4.4,7,2,0,No,Silver,Yes
+ECOM0373,37.0,Female,Mobile,Direct,8,11.4,3,3,0,No,Basic,Yes
+ECOM0374,35.0,Male,Mobile,Organic,11,0.7,6,2,1,No,Basic,No
+ECOM0375,60.0,Female,Mobile,Email,8,6.1,4,1,0,No,Silver,No
+ECOM0376,22.0,Male,Mobile,Social Media,5,6.0,4,1,1,Yes,Silver,Yes
+ECOM0377,53.0,Female,Mobile,Organic,7,7.5,2,1,4,No,Basic,No
+ECOM0378,53.0,Female,Desktop,Direct,6,5.3,3,0,1,No,Basic,No
+ECOM0379,36.0,Male,Mobile,Social Media,7,11.1,4,0,1,No,Basic,Yes
+ECOM0380,30.0,Female,Tablet,Direct,5,3.3,6,0,1,Yes,Basic,No
+ECOM0381,18.0,Other,Desktop,Social Media,6,12.2,3,2,2,Yes,Silver,No
+ECOM0382,62.0,Male,Tablet,Direct,4,2.5,4,1,0,No,Silver,No
+ECOM0383,63.0,Male,Desktop,Direct,7,7.9,3,2,1,Yes,Silver,Yes
+ECOM0384,29.0,Female,Mobile,Email,3,14.1,5,0,0,No,Basic,No
+ECOM0385,19.0,Female,Mobile,Organic,6,3.1,4,2,2,Yes,Silver,No
+ECOM0386,23.0,Male,Mobile,Paid Ads,6,3.8,4,0,4,No,Basic,No
+ECOM0387,21.0,Female,Desktop,Email,2,12.5,5,2,2,Yes,Basic,Yes
+ECOM0388,57.0,Female,Mobile,Direct,5,7.1,7,3,0,No,Silver,Yes
+ECOM0389,60.0,Female,Mobile,Social Media,6,1.3,5,0,0,No,Gold,No
+ECOM0390,25.0,Male,Desktop,Organic,8,7.3,6,1,4,No,Gold,Yes
+ECOM0391,53.0,Male,Mobile,Organic,8,9.9,4,2,2,No,Basic,Yes
+ECOM0392,26.0,Male,Mobile,Paid Ads,10,12.8,4,0,1,No,Basic,No
+ECOM0393,35.0,Male,Desktop,Direct,11,7.8,5,2,0,Yes,Silver,Yes
+ECOM0394,46.0,Female,Mobile,Organic,4,9.0,4,1,0,No,Silver,No
+ECOM0395,52.0,Male,Mobile,Paid Ads,10,18.0,2,1,1,No,Basic,Yes
+ECOM0396,59.0,Female,Desktop,Direct,7,11.7,2,1,0,No,Basic,Yes
+ECOM0397,20.0,Male,Mobile,Organic,9,5.1,2,0,3,No,Basic,Yes
+ECOM0398,27.0,Female,Mobile,Organic,3,5.6,5,0,5,No,Basic,Yes
+ECOM0399,31.0,Other,Mobile,Paid Ads,6,13.7,4,0,2,Yes,Basic,No
+ECOM0400,32.0,Female,Desktop,Paid Ads,6,7.7,2,2,0,Yes,Silver,No
+ECOM0401,65.0,Female,Mobile,Organic,4,6.9,3,0,1,Yes,Basic,No
+ECOM0402,55.0,Female,Desktop,Paid Ads,4,5.0,3,1,1,No,Silver,No
+ECOM0403,33.0,Female,Desktop,Email,6,13.4,5,1,1,No,Silver,Yes
+ECOM0404,64.0,Female,Mobile,Direct,4,3.3,6,2,3,Yes,Basic,No
+ECOM0405,41.0,Male,Mobile,Direct,9,4.4,3,5,2,No,Basic,No
+ECOM0406,42.0,Female,Mobile,Paid Ads,7,13.4,7,1,0,Yes,Gold,Yes
+ECOM0407,38.0,Male,Desktop,Email,5,13.3,2,2,2,No,Basic,No
+ECOM0408,24.0,Female,Mobile,Organic,4,25.2,4,0,0,No,Gold,No
+ECOM0409,62.0,Male,Mobile,Email,11,6.1,2,0,6,No,Basic,Yes
+ECOM0410,18.0,Female,Mobile,Organic,10,5.1,5,1,1,Yes,Basic,Yes
+ECOM0411,26.0,Male,Tablet,Paid Ads,3,5.4,3,0,2,No,Gold,No
+ECOM0412,29.0,Male,Mobile,Organic,10,1.5,6,0,2,No,Basic,No
+ECOM0413,31.0,Female,Desktop,Email,4,0.8,6,1,1,No,Basic,No
+ECOM0414,24.0,Male,Mobile,Organic,3,7.8,2,0,5,No,Gold,No
+ECOM0415,18.0,Female,Desktop,Social Media,5,4.8,5,0,1,Yes,Basic,No
+ECOM0416,50.0,Female,Mobile,Organic,3,3.5,5,1,2,Yes,Basic,Yes
+ECOM0417,64.0,Male,Mobile,Email,5,6.8,7,1,1,Yes,Gold,No
+ECOM0418,23.0,Male,Desktop,Paid Ads,6,7.9,4,0,1,No,Basic,No
+ECOM0419,32.0,Female,Tablet,Organic,2,5.8,4,2,1,Yes,Basic,No
+ECOM0420,42.0,Female,Mobile,Direct,7,5.9,7,0,1,No,Silver,Yes
+ECOM0421,62.0,Male,Mobile,Direct,8,4.7,4,1,1,No,Silver,Yes
+ECOM0422,51.0,Male,Mobile,Social Media,3,10.4,4,3,5,No,Basic,Yes
+ECOM0423,54.0,Other,Mobile,Paid Ads,4,4.2,3,0,1,No,Basic,No
+ECOM0424,45.0,Male,Mobile,Social Media,4,2.9,3,3,3,No,Silver,Yes
+ECOM0425,38.0,Male,Desktop,Organic,10,4.6,4,0,2,No,Silver,Yes
+ECOM0426,27.0,Female,Mobile,Email,8,7.5,4,0,2,No,Basic,No
+ECOM0427,59.0,Male,Desktop,Organic,7,10.8,4,2,2,No,Basic,No
+ECOM0428,56.0,Female,Mobile,Direct,4,20.3,1,0,1,Yes,Basic,Yes
+ECOM0429,19.0,Male,Mobile,Direct,10,6.8,4,0,2,No,Basic,Yes
+ECOM0430,52.0,Female,Desktop,Paid Ads,6,17.0,3,2,0,No,Silver,Yes
+ECOM0431,22.0,Male,Mobile,Email,5,3.9,4,2,1,No,Gold,No
+ECOM0432,53.0,Male,Desktop,Email,6,3.4,3,1,1,Yes,Basic,No
+ECOM0433,57.0,Male,Mobile,Direct,5,8.7,3,0,2,Yes,Gold,No
+ECOM0434,24.0,Male,Tablet,Organic,10,9.6,5,0,2,Yes,Silver,Yes
+ECOM0435,38.0,Female,Desktop,Organic,5,7.3,4,2,3,No,Silver,Yes
+ECOM0436,23.0,Male,Desktop,Email,8,32.0,2,3,2,Yes,Gold,Yes
+ECOM0437,45.0,Female,Mobile,Social Media,5,4.1,5,0,2,No,Basic,No
+ECOM0438,62.0,Female,Mobile,Social Media,4,15.0,3,4,1,No,Gold,Yes
+ECOM0439,21.0,Female,Mobile,,3,3.4,6,1,1,Yes,,No
+ECOM0440,37.0,Female,Mobile,Email,4,10.2,2,1,3,No,Basic,Yes
+ECOM0441,64.0,Female,Mobile,Organic,6,6.6,3,0,2,Yes,Basic,Yes
+ECOM0442,32.0,Male,Mobile,Organic,4,7.7,4,0,2,Yes,Basic,Yes
+ECOM0443,24.0,Male,Mobile,Organic,10,8.8,4,2,2,Yes,Silver,No
+ECOM0444,41.0,Male,Mobile,Social Media,8,6.8,3,1,1,No,Basic,No
+ECOM0445,42.0,Female,Mobile,Direct,5,5.9,7,1,3,No,Basic,Yes
+ECOM0446,49.0,Female,Mobile,Social Media,9,1.2,7,2,2,Yes,Basic,Yes
+ECOM0447,33.0,Female,,Paid Ads,7,12.0,3,2,0,Yes,Basic,No
+ECOM0448,63.0,Male,Desktop,Paid Ads,10,2.2,4,1,0,No,Basic,Yes
+ECOM0449,43.0,Male,Mobile,Social Media,4,4.8,2,2,2,No,Basic,No
+ECOM0450,31.0,Female,Mobile,Paid Ads,5,8.1,5,1,5,Yes,Gold,Yes
+ECOM0451,64.0,Male,Mobile,Paid Ads,6,2.5,3,0,4,No,Silver,No
+ECOM0452,62.0,Female,Desktop,Email,4,5.9,5,1,1,No,Basic,No
+ECOM0453,41.0,Female,Mobile,Organic,7,11.1,4,1,1,No,Silver,Yes
+ECOM0454,19.0,Female,Mobile,Organic,8,4.7,3,0,0,No,Silver,No
+ECOM0455,46.0,Female,Tablet,Direct,4,5.9,5,0,1,No,Basic,No
+ECOM0456,44.0,Male,Mobile,Paid Ads,7,3.0,4,1,3,No,Basic,Yes
+ECOM0457,25.0,Male,Desktop,Direct,4,5.2,3,1,1,No,Basic,Yes
+ECOM0458,48.0,Female,Desktop,Direct,4,2.2,6,2,1,No,Basic,No
+ECOM0459,58.0,Male,Mobile,Organic,5,7.4,3,0,1,No,Gold,No
+ECOM0460,23.0,Male,Mobile,Paid Ads,7,1.8,3,0,1,Yes,Basic,No
+ECOM0461,52.0,Male,Desktop,Social Media,3,4.0,5,2,1,No,Basic,Yes
+ECOM0462,24.0,Male,Tablet,Paid Ads,3,6.7,6,1,1,Yes,Basic,No
+ECOM0463,53.0,Female,Mobile,Organic,10,5.6,6,1,1,Yes,Silver,No
+ECOM0464,38.0,Male,Mobile,Social Media,3,8.4,6,0,3,No,Gold,Yes
+ECOM0465,18.0,Female,Mobile,Paid Ads,4,6.0,4,1,1,No,Basic,Yes
+ECOM0466,64.0,Other,Mobile,Paid Ads,10,1.2,2,2,2,Yes,Basic,Yes
+ECOM0467,25.0,Female,Desktop,Email,11,2.5,5,1,0,Yes,Silver,No
+ECOM0468,46.0,Male,Mobile,Social Media,7,6.4,2,1,1,No,Basic,Yes
+ECOM0469,26.0,Female,Desktop,Social Media,8,13.1,5,0,1,No,Basic,No
+ECOM0470,62.0,Female,Desktop,Direct,6,11.6,4,1,0,No,Silver,Yes
+ECOM0471,53.0,Male,Desktop,Social Media,11,31.5,5,2,2,No,Basic,Yes
+ECOM0472,56.0,Male,Mobile,Social Media,7,4.3,3,1,1,No,Basic,Yes
+ECOM0473,38.0,Female,Desktop,Email,6,10.8,4,2,2,Yes,Basic,Yes
+ECOM0474,40.0,Male,Desktop,Social Media,4,10.3,2,1,3,No,Basic,No
+ECOM0475,48.0,Male,Desktop,,8,17.5,4,0,0,Yes,Gold,Yes
+ECOM0476,55.0,Female,Mobile,Social Media,9,14.5,1,1,4,No,Basic,No
+ECOM0477,58.0,Male,,Paid Ads,4,7.8,8,0,4,No,Basic,Yes
+ECOM0478,18.0,Female,Mobile,Direct,3,9.7,3,0,2,Yes,Silver,Yes
+ECOM0479,49.0,Male,Desktop,Direct,14,8.4,2,3,1,No,Silver,Yes
+ECOM0480,23.0,Female,Desktop,Email,3,6.3,9,2,0,Yes,Basic,Yes
+ECOM0481,31.0,Female,Mobile,Social Media,4,9.2,2,1,2,No,Silver,No
+ECOM0482,57.0,Male,Mobile,Paid Ads,5,7.3,5,2,4,Yes,Silver,Yes
+ECOM0483,30.0,Male,Mobile,Paid Ads,5,7.1,4,0,3,No,Basic,No
+ECOM0484,56.0,Male,Desktop,Email,5,18.0,6,2,1,No,Basic,Yes
+ECOM0485,40.0,Other,Mobile,Paid Ads,3,7.9,5,0,1,Yes,Silver,No
+ECOM0486,29.0,Male,Mobile,Paid Ads,3,6.8,5,3,1,No,Basic,Yes
+ECOM0487,34.0,Male,Desktop,Paid Ads,6,5.7,6,1,2,Yes,Basic,No
+ECOM0488,43.0,Male,Desktop,Paid Ads,4,5.3,3,0,3,No,Basic,No
+ECOM0489,54.0,Female,Mobile,Organic,8,2.4,4,1,0,No,Basic,No
+ECOM0490,47.0,Female,Mobile,Email,5,6.3,6,0,0,Yes,Basic,No
+ECOM0491,62.0,Female,Tablet,Email,4,13.5,5,0,3,Yes,Basic,Yes
+ECOM0492,59.0,Male,Desktop,Organic,2,4.2,7,0,3,Yes,Gold,No
+ECOM0493,54.0,Female,Mobile,Direct,6,23.1,2,2,2,No,Silver,Yes
+ECOM0494,46.0,Female,Mobile,Email,7,0.7,5,0,2,No,Basic,No
+ECOM0495,31.0,Male,Mobile,Organic,8,9.0,8,1,1,Yes,Basic,Yes
+ECOM0496,,Female,Mobile,Paid Ads,6,7.5,5,1,1,Yes,Gold,No
+ECOM0497,23.0,Female,Desktop,Paid Ads,8,,4,2,4,No,Silver,Yes
+ECOM0498,35.0,Male,Mobile,Paid Ads,2,3.9,5,0,1,Yes,Silver,Yes
+ECOM0499,62.0,Male,Mobile,Social Media,4,2.2,3,0,1,Yes,Basic,No
+ECOM0500,38.0,Female,Desktop,Direct,4,5.5,2,2,4,No,Basic,Yes
+ECOM0501,23.0,Female,Tablet,Social Media,9,4.8,2,1,1,Yes,Basic,Yes
+ECOM0502,49.0,Female,Desktop,Email,5,1.5,4,2,1,No,Silver,Yes
+ECOM0503,64.0,Male,Mobile,Organic,9,6.9,3,1,1,Yes,Gold,Yes
+ECOM0504,59.0,Male,Mobile,Paid Ads,6,4.5,5,1,2,No,Basic,No
+ECOM0505,31.0,Female,Mobile,Paid Ads,6,15.7,3,0,1,No,Silver,Yes
+ECOM0506,39.0,Male,Mobile,Email,7,,2,0,2,Yes,Gold,Yes
+ECOM0507,43.0,Female,Mobile,Email,10,3.5,2,1,2,No,Gold,Yes
+ECOM0508,29.0,Female,Mobile,Paid Ads,8,6.4,3,0,1,No,Basic,No
+ECOM0509,30.0,Other,Mobile,Paid Ads,3,7.4,6,0,3,No,Basic,No
+ECOM0510,29.0,Female,Desktop,Organic,5,9.6,3,0,3,Yes,Gold,Yes
+ECOM0511,65.0,Female,Tablet,Direct,6,6.6,3,0,1,No,Basic,No
+ECOM0512,53.0,Female,,Paid Ads,4,22.4,5,0,1,Yes,Basic,Yes
+ECOM0513,58.0,Male,Mobile,Direct,5,2.4,4,0,2,Yes,Basic,No
+ECOM0514,57.0,Male,Mobile,Direct,7,4.5,2,2,0,Yes,Basic,Yes
+ECOM0515,64.0,Other,Mobile,Direct,5,3.5,4,0,4,No,Basic,Yes
+ECOM0516,23.0,Female,Mobile,Paid Ads,5,5.0,3,0,2,Yes,Basic,No
+ECOM0517,60.0,Female,Mobile,Email,8,8.0,6,1,1,Yes,Gold,Yes
+ECOM0518,21.0,Male,Desktop,Organic,5,7.6,7,2,2,No,Basic,Yes
+ECOM0519,40.0,Female,Mobile,Email,5,9.4,2,0,1,No,Gold,No
+ECOM0520,46.0,Male,Desktop,Paid Ads,3,6.9,5,2,3,Yes,Gold,Yes
+ECOM0521,35.0,Male,Mobile,Email,5,7.2,5,1,1,No,Silver,Yes
+ECOM0522,25.0,Female,Mobile,Direct,9,7.0,2,1,0,Yes,Basic,No
+ECOM0523,27.0,Male,Mobile,Organic,11,4.7,3,1,2,No,Gold,No
+ECOM0524,57.0,Female,Mobile,Social Media,6,4.4,2,1,0,Yes,Basic,No
+ECOM0525,33.0,Female,Mobile,Email,5,3.4,3,2,0,No,Basic,Yes
+ECOM0526,32.0,Male,Tablet,Social Media,5,9.7,4,1,1,No,Gold,No
+ECOM0527,62.0,Male,Mobile,Organic,4,,6,1,1,Yes,Basic,No
+ECOM0528,24.0,Male,Mobile,Organic,8,7.1,4,1,1,Yes,Gold,Yes
+ECOM0529,61.0,Male,Mobile,Paid Ads,6,11.0,2,2,2,No,Basic,Yes
+ECOM0530,62.0,Other,Mobile,Email,6,12.9,6,1,1,No,Basic,Yes
+ECOM0531,46.0,Other,Mobile,Organic,8,0.6,4,0,1,No,Silver,Yes
+ECOM0532,,Male,Mobile,Organic,6,4.8,2,1,1,No,Silver,No
+ECOM0533,25.0,Female,Desktop,Social Media,4,3.6,7,2,3,No,Basic,No
+ECOM0534,31.0,Male,Mobile,Organic,7,4.5,9,0,4,No,Gold,Yes
+ECOM0535,45.0,Other,Mobile,Paid Ads,3,14.7,4,1,1,No,Basic,Yes
+ECOM0536,25.0,Female,Desktop,Paid Ads,8,3.6,3,2,2,No,Basic,No
+ECOM0537,39.0,Female,Desktop,Organic,8,11.0,4,1,3,Yes,Silver,Yes
+ECOM0538,23.0,Female,Mobile,,6,7.2,7,3,1,No,Basic,Yes
+ECOM0539,43.0,Female,Mobile,Organic,6,4.3,9,3,4,Yes,Basic,No
+ECOM0540,19.0,Male,Mobile,Social Media,2,4.0,4,1,0,Yes,Basic,Yes
+ECOM0541,52.0,Female,Mobile,Direct,7,7.7,4,0,3,Yes,Basic,No
+ECOM0542,20.0,Male,Mobile,Email,7,6.1,2,4,1,No,Gold,Yes
+ECOM0543,27.0,Male,Desktop,Direct,10,1.4,1,3,1,No,Basic,Yes
+ECOM0544,26.0,Male,Mobile,Organic,5,3.0,4,2,1,No,Silver,Yes
+ECOM0545,57.0,Female,Desktop,Social Media,4,7.9,2,1,1,Yes,Silver,No
+ECOM0546,20.0,Female,Mobile,Social Media,4,2.3,2,0,2,No,Basic,Yes
+ECOM0547,38.0,Male,Desktop,Email,3,12.0,2,3,2,No,Gold,Yes
+ECOM0548,46.0,Male,Desktop,Direct,9,1.7,7,0,0,Yes,Basic,Yes
+ECOM0549,42.0,Male,Mobile,Organic,5,5.3,3,4,2,Yes,Basic,No
+ECOM0550,50.0,Male,Mobile,Direct,7,9.9,3,1,1,Yes,Silver,Yes
+ECOM0551,56.0,Female,Mobile,Direct,7,2.8,4,2,4,No,Silver,Yes
+ECOM0552,36.0,Male,Desktop,Email,3,2.1,5,2,2,Yes,Basic,Yes
+ECOM0553,57.0,Female,Mobile,Social Media,6,8.8,4,0,0,No,Silver,No
+ECOM0554,33.0,Female,Mobile,Email,6,11.2,8,3,0,Yes,Gold,Yes
+ECOM0555,65.0,Male,Mobile,Social Media,4,,6,1,2,No,Basic,No
+ECOM0556,42.0,Female,Desktop,Paid Ads,6,4.7,2,0,0,Yes,Silver,No
+ECOM0557,53.0,Female,Mobile,Email,7,1.7,5,0,4,No,Basic,No
+ECOM0558,60.0,Female,Mobile,Direct,8,6.7,3,1,0,No,Basic,No
+ECOM0559,56.0,Female,Tablet,Email,6,1.2,4,0,1,Yes,Basic,No
+ECOM0560,58.0,Male,Mobile,Email,5,14.8,4,0,1,No,Basic,No
+ECOM0561,43.0,Female,Desktop,Paid Ads,7,5.7,4,1,2,No,Silver,Yes
+ECOM0562,20.0,Male,Mobile,Email,9,3.0,4,0,2,Yes,Basic,No
+ECOM0563,41.0,Male,Mobile,Direct,2,4.0,2,3,1,No,Basic,No
+ECOM0564,26.0,Female,Desktop,Organic,5,7.1,2,3,1,Yes,Basic,Yes
+ECOM0565,60.0,Female,Desktop,Direct,6,4.5,2,0,3,No,Basic,No
+ECOM0566,29.0,Male,Desktop,Paid Ads,9,6.3,4,0,2,No,Basic,Yes
+ECOM0567,28.0,Male,Mobile,Direct,6,2.7,5,0,0,Yes,Basic,Yes
+ECOM0568,29.0,Male,Mobile,Email,5,13.1,3,2,1,Yes,Basic,Yes
+ECOM0569,48.0,Male,Mobile,Paid Ads,4,4.0,2,2,2,Yes,Basic,Yes
+ECOM0570,45.0,Female,Mobile,Social Media,6,0.8,5,0,1,No,Basic,No
+ECOM0571,63.0,Female,Mobile,Paid Ads,3,4.8,2,1,0,Yes,Basic,Yes
+ECOM0572,37.0,Male,Mobile,Organic,5,3.6,9,0,1,Yes,Basic,Yes
+ECOM0573,31.0,Female,Mobile,Social Media,7,12.5,1,1,4,No,Silver,No
+ECOM0574,20.0,Male,Mobile,Social Media,4,3.0,1,1,2,Yes,Silver,No
+ECOM0575,18.0,Male,Mobile,Social Media,2,4.4,5,1,0,Yes,,No
+ECOM0576,35.0,Male,Mobile,Social Media,7,7.3,2,1,2,No,Basic,No
+ECOM0577,62.0,Female,Desktop,Paid Ads,7,9.4,6,1,1,Yes,Basic,Yes
+ECOM0578,43.0,Female,Mobile,Organic,8,15.5,3,3,1,No,Basic,Yes
+ECOM0579,60.0,Female,Mobile,Paid Ads,2,3.2,5,2,2,No,Basic,No
+ECOM0580,22.0,Female,Desktop,Organic,4,14.4,4,3,4,Yes,Gold,Yes
+ECOM0581,22.0,Male,Desktop,Paid Ads,6,12.2,4,0,4,No,Basic,No
+ECOM0582,58.0,Female,Mobile,Paid Ads,6,3.5,7,0,1,Yes,Basic,Yes
+ECOM0583,23.0,Female,Mobile,Social Media,13,3.2,5,2,1,No,Silver,Yes
+ECOM0584,20.0,Female,Mobile,Paid Ads,9,8.4,5,0,1,No,Gold,Yes
+ECOM0585,37.0,Female,Mobile,Direct,8,6.2,5,1,2,No,Basic,Yes
+ECOM0586,62.0,Male,Desktop,Paid Ads,4,,3,2,1,No,Basic,No
+ECOM0587,51.0,Female,Tablet,Social Media,4,4.9,5,1,0,No,Basic,Yes
+ECOM0588,22.0,Other,Mobile,Email,7,6.7,3,2,1,Yes,Silver,Yes
+ECOM0589,58.0,Female,Desktop,Paid Ads,5,5.8,2,1,1,No,Basic,Yes
+ECOM0590,58.0,Male,Mobile,Social Media,6,8.3,4,2,1,Yes,Basic,No
+ECOM0591,56.0,Female,Mobile,Paid Ads,7,3.1,2,3,3,No,Basic,Yes
+ECOM0592,61.0,Female,Desktop,Social Media,7,7.0,3,0,0,No,Basic,No
+ECOM0593,29.0,Male,Mobile,Paid Ads,9,15.3,4,0,1,Yes,Silver,Yes
+ECOM0594,65.0,Other,Mobile,Organic,7,14.7,2,2,0,No,Basic,No
+ECOM0595,33.0,Male,Mobile,Organic,8,7.6,4,2,2,No,Basic,Yes
+ECOM0596,56.0,Female,Tablet,Direct,6,3.0,6,2,1,No,Basic,No
+ECOM0597,45.0,Female,Mobile,Direct,5,20.0,2,1,2,No,Silver,Yes
+ECOM0598,55.0,Male,Mobile,Direct,5,8.3,4,4,0,No,Basic,Yes
+ECOM0599,48.0,Female,Mobile,Direct,7,18.8,7,1,3,No,Gold,Yes
+ECOM0600,48.0,Male,Mobile,Social Media,7,8.5,2,0,3,Yes,Basic,No
+ECOM0601,47.0,Male,Mobile,Social Media,6,0.5,3,1,3,No,Basic,No
+ECOM0602,55.0,Male,Desktop,Organic,5,20.0,4,0,2,Yes,Basic,Yes
+ECOM0603,53.0,Male,Desktop,Email,4,11.1,3,2,1,No,Basic,Yes
+ECOM0604,24.0,Male,Desktop,Organic,7,6.5,4,1,2,No,Basic,Yes
+ECOM0605,57.0,Female,Desktop,Direct,5,1.3,8,2,2,No,Basic,Yes
+ECOM0606,43.0,Female,Mobile,Organic,10,11.9,6,1,1,No,Basic,Yes
+ECOM0607,33.0,Male,Mobile,Organic,6,8.5,5,0,2,Yes,Basic,Yes
+ECOM0608,42.0,Female,Mobile,Organic,6,23.6,3,1,2,Yes,Silver,Yes
+ECOM0609,64.0,Female,Mobile,Organic,2,17.6,4,3,1,Yes,Basic,No
+ECOM0610,59.0,Female,Desktop,Organic,6,18.4,2,1,0,Yes,Silver,Yes
+ECOM0611,58.0,Male,Desktop,Paid Ads,5,7.5,6,2,1,Yes,Silver,Yes
+ECOM0612,40.0,Male,Tablet,Social Media,7,7.2,3,0,4,No,Silver,Yes
+ECOM0613,55.0,Male,Mobile,Email,9,8.5,4,1,4,No,Basic,Yes
+ECOM0614,36.0,Female,Mobile,Direct,7,3.8,2,2,1,No,Basic,Yes
+ECOM0615,50.0,Female,Mobile,Email,5,6.6,5,0,1,No,Silver,No
+ECOM0616,48.0,Male,Mobile,Paid Ads,5,5.7,5,2,1,No,Basic,Yes
+ECOM0617,29.0,Female,Mobile,Social Media,6,14.1,5,1,2,Yes,Basic,Yes
+ECOM0618,30.0,Male,Mobile,Organic,8,16.0,4,0,3,No,Basic,Yes
+ECOM0619,20.0,Male,Mobile,Social Media,6,10.2,1,1,1,No,Basic,No
+ECOM0620,24.0,Female,Desktop,Direct,7,3.3,4,3,5,Yes,Basic,Yes
+ECOM0621,38.0,Female,Mobile,Email,6,20.8,7,0,3,No,Basic,Yes
+ECOM0622,40.0,Female,Mobile,Organic,5,11.9,2,0,0,No,Silver,No
+ECOM0623,25.0,Male,Desktop,Social Media,7,8.1,5,1,0,No,Basic,No
+ECOM0624,38.0,Male,Mobile,Paid Ads,7,9.5,3,1,2,No,Basic,Yes
+ECOM0625,47.0,Female,Desktop,Paid Ads,5,2.0,6,1,2,No,Gold,Yes
+ECOM0626,29.0,Male,Desktop,Email,4,5.7,3,0,0,Yes,Basic,No
+ECOM0627,34.0,Female,Mobile,Direct,3,14.9,6,2,1,No,Basic,Yes
+ECOM0628,35.0,Female,Desktop,Paid Ads,8,1.9,5,2,0,No,Basic,No
+ECOM0629,42.0,Male,Desktop,Paid Ads,4,1.8,4,1,2,Yes,Basic,No
+ECOM0630,35.0,Female,Desktop,Organic,7,11.9,8,0,0,Yes,Basic,Yes
+ECOM0631,53.0,Female,Desktop,Organic,5,9.1,5,1,2,Yes,Basic,Yes
+ECOM0632,33.0,Male,Desktop,Direct,9,1.9,3,1,1,No,Silver,Yes
+ECOM0633,38.0,Female,Mobile,Email,9,5.3,2,1,0,No,Gold,Yes
+ECOM0634,36.0,Male,Mobile,Social Media,6,8.1,1,1,0,No,Basic,No
+ECOM0635,26.0,Female,Desktop,Email,6,7.5,5,0,1,Yes,Silver,No
+ECOM0636,50.0,Female,Tablet,Organic,1,8.6,6,1,1,No,Basic,No
+ECOM0637,29.0,Female,Mobile,Paid Ads,5,5.0,4,2,2,Yes,Silver,No
+ECOM0638,32.0,Female,Desktop,,5,,3,1,2,No,Basic,Yes
+ECOM0639,56.0,Female,Mobile,Paid Ads,7,10.1,2,5,1,No,Basic,Yes
+ECOM0640,63.0,Female,Desktop,Email,8,9.6,5,0,1,No,Basic,No
+ECOM0641,50.0,Male,Tablet,Organic,5,5.1,6,0,2,Yes,Basic,No
+ECOM0642,61.0,Female,Mobile,Organic,6,10.8,3,1,1,Yes,Gold,No
+ECOM0643,59.0,Female,Mobile,Paid Ads,5,3.0,6,1,0,Yes,,No
+ECOM0644,41.0,Female,Mobile,Organic,4,4.0,5,1,0,No,Basic,No
+ECOM0645,54.0,Female,Mobile,Organic,15,11.9,8,0,1,Yes,Basic,Yes
+ECOM0646,33.0,Female,Mobile,Paid Ads,6,10.6,7,2,3,No,Gold,Yes
+ECOM0647,40.0,Male,Mobile,,4,5.5,2,0,0,Yes,Basic,No
+ECOM0648,43.0,Female,Mobile,Social Media,5,3.9,3,1,2,No,Basic,Yes
+ECOM0649,,Male,Mobile,Organic,11,4.3,5,1,0,Yes,Basic,Yes
+ECOM0650,58.0,Male,Mobile,Direct,6,9.8,3,0,3,Yes,Basic,Yes
+ECOM0651,41.0,Female,Desktop,Social Media,6,8.6,5,2,1,No,Basic,No
+ECOM0652,49.0,Female,Desktop,Organic,8,3.7,3,0,0,No,Silver,Yes
+ECOM0653,27.0,Female,Desktop,Social Media,6,10.6,3,3,1,No,Gold,No
+ECOM0654,56.0,Male,Desktop,Organic,10,5.3,3,1,0,No,Silver,No
+ECOM0655,44.0,Female,Desktop,Social Media,11,3.1,5,2,0,Yes,Basic,No
+ECOM0656,43.0,Male,Mobile,Organic,6,4.7,3,0,0,No,Basic,No
+ECOM0657,54.0,Male,Mobile,Organic,5,7.0,3,0,2,No,Silver,No
+ECOM0658,48.0,Male,Mobile,Social Media,4,10.3,2,0,2,Yes,Basic,No
+ECOM0659,21.0,Male,Mobile,Direct,6,9.9,5,1,6,No,Silver,Yes
+ECOM0660,31.0,Other,Mobile,Organic,6,6.1,4,0,1,Yes,Basic,Yes
+ECOM0661,26.0,Female,Desktop,Organic,3,7.6,4,1,2,Yes,Gold,No
+ECOM0662,53.0,Female,Desktop,Direct,5,5.7,6,1,0,Yes,Basic,No
+ECOM0663,19.0,Female,Mobile,Direct,6,3.7,6,3,1,No,Gold,Yes
+ECOM0664,27.0,Male,Mobile,Paid Ads,4,6.2,2,2,1,Yes,Basic,No
+ECOM0665,46.0,Male,Mobile,Organic,8,1.3,3,2,2,No,Silver,No
+ECOM0666,51.0,Male,Desktop,Social Media,9,16.2,3,1,1,No,Basic,No
+ECOM0667,42.0,Female,Desktop,Organic,11,7.4,5,1,2,Yes,,Yes
+ECOM0668,59.0,Other,Mobile,Organic,5,8.9,2,0,2,No,Basic,No
+ECOM0669,62.0,Male,Mobile,Social Media,5,3.8,4,1,1,Yes,Basic,No
+ECOM0670,24.0,Male,Mobile,Email,5,7.4,3,1,0,Yes,Basic,No
+ECOM0671,63.0,Other,Mobile,Social Media,9,8.3,2,4,6,No,Basic,Yes
+ECOM0672,47.0,Female,Desktop,Email,5,5.5,1,1,0,No,Gold,No
+ECOM0673,48.0,Female,Desktop,Social Media,9,5.7,3,0,1,Yes,Silver,No
+ECOM0674,22.0,Male,Mobile,Social Media,7,2.2,3,1,1,No,Silver,No
+ECOM0675,47.0,Female,Mobile,Paid Ads,4,19.6,8,1,1,No,Basic,No
+ECOM0676,52.0,Female,Mobile,Direct,9,3.8,4,1,2,No,Basic,Yes
+ECOM0677,45.0,Female,Mobile,Social Media,7,4.2,4,0,4,No,Basic,No
+ECOM0678,22.0,Female,Mobile,Email,3,16.9,2,0,1,No,Basic,No
+ECOM0679,43.0,Male,Mobile,Organic,6,9.1,4,1,0,No,Basic,No
+ECOM0680,62.0,Male,Tablet,Organic,7,10.4,1,0,3,No,Silver,Yes
+ECOM0681,52.0,Female,Mobile,Paid Ads,9,2.1,4,0,1,No,Basic,No
+ECOM0682,24.0,Female,Mobile,Organic,6,7.3,8,2,0,No,Basic,No
+ECOM0683,64.0,Female,Mobile,Social Media,7,2.1,4,2,2,Yes,Basic,Yes
+ECOM0684,64.0,Male,Mobile,Email,6,3.4,4,0,1,Yes,Basic,No
+ECOM0685,26.0,Male,Desktop,Organic,4,21.4,1,2,2,No,Basic,No
+ECOM0686,56.0,Male,Mobile,Organic,4,2.9,1,4,3,Yes,Basic,No
+ECOM0687,37.0,Female,Desktop,Social Media,9,10.1,2,1,1,Yes,Basic,No
+ECOM0688,46.0,Female,Desktop,Direct,8,3.1,3,1,0,No,Basic,No
+ECOM0689,39.0,Female,Mobile,Email,6,3.4,4,0,2,No,Silver,No
+ECOM0690,55.0,Male,Mobile,Social Media,8,29.6,5,1,2,Yes,Gold,No
+ECOM0691,65.0,Female,Tablet,Organic,4,,6,2,0,Yes,Basic,No
+ECOM0692,56.0,Male,Mobile,Email,7,2.0,4,0,1,No,Basic,Yes
+ECOM0693,62.0,Male,Mobile,Organic,5,10.4,4,1,2,No,Basic,Yes
+ECOM0694,63.0,Female,Desktop,Email,7,14.2,2,3,1,No,Silver,Yes
+ECOM0695,22.0,Female,Desktop,Paid Ads,7,11.0,5,3,1,No,Basic,Yes
+ECOM0696,30.0,Female,Mobile,Social Media,7,5.7,7,0,3,No,Basic,No
+ECOM0697,52.0,Female,Mobile,Social Media,3,5.9,6,1,2,Yes,Basic,No
+ECOM0698,46.0,Female,Mobile,Organic,8,4.4,4,3,4,No,Gold,Yes
+ECOM0699,20.0,Male,Desktop,Organic,4,2.6,6,1,2,No,Basic,Yes
+ECOM0700,22.0,Female,Mobile,Social Media,6,8.1,5,1,0,Yes,Basic,Yes
+ECOM0701,42.0,Female,Mobile,Direct,7,5.5,4,1,2,Yes,Basic,No
+ECOM0702,47.0,Male,Desktop,Organic,2,2.2,4,2,2,No,Basic,Yes
+ECOM0703,26.0,Male,Tablet,Email,8,6.2,3,2,2,No,Basic,No
+ECOM0704,26.0,Female,Desktop,Paid Ads,6,3.8,4,0,0,No,Gold,No
+ECOM0705,24.0,Male,Mobile,Organic,6,7.9,3,2,3,No,Silver,Yes
+ECOM0706,45.0,Male,Mobile,Organic,7,7.3,3,0,1,No,Gold,No
+ECOM0707,18.0,Male,Tablet,Social Media,6,5.0,3,5,4,Yes,Gold,Yes
+ECOM0708,45.0,Male,Desktop,Paid Ads,6,6.4,4,0,1,No,Basic,No
+ECOM0709,40.0,Female,Mobile,Social Media,6,6.8,4,3,1,No,Silver,Yes
+ECOM0710,40.0,Male,Desktop,Paid Ads,11,11.9,5,2,0,Yes,Silver,No
+ECOM0711,50.0,Female,Mobile,Direct,8,6.3,6,4,3,No,Basic,Yes
+ECOM0712,43.0,Male,Mobile,Paid Ads,6,4.5,8,1,1,Yes,Silver,Yes
+ECOM0713,52.0,Male,Mobile,Direct,8,,4,5,1,No,Gold,Yes
+ECOM0714,54.0,Female,Mobile,Paid Ads,3,18.6,4,1,1,No,Silver,No
+ECOM0715,62.0,Female,Mobile,Direct,6,3.2,5,2,2,No,Silver,No
+ECOM0716,56.0,Male,Desktop,Paid Ads,7,5.6,6,0,1,No,Basic,Yes
+ECOM0717,42.0,Male,Mobile,Paid Ads,4,5.5,5,1,0,No,Silver,No
+ECOM0718,41.0,Female,Mobile,Paid Ads,5,5.7,5,4,3,Yes,Basic,Yes
+ECOM0719,29.0,Male,Mobile,Direct,7,1.5,6,0,1,No,Silver,No
+ECOM0720,46.0,Male,Mobile,Social Media,10,2.5,3,2,0,No,Silver,No
+ECOM0721,24.0,Male,Mobile,Email,4,5.3,3,0,0,Yes,Basic,Yes
+ECOM0722,62.0,Female,Mobile,Email,5,4.3,2,1,0,No,Basic,No
+ECOM0723,58.0,Female,Mobile,Direct,3,7.8,5,1,1,No,Silver,No
+ECOM0724,23.0,Male,Desktop,Social Media,9,13.0,6,1,2,No,Basic,No
+ECOM0725,55.0,Female,Desktop,Paid Ads,9,8.3,4,0,2,No,,No
+ECOM0726,23.0,Male,Mobile,Paid Ads,3,7.0,5,0,1,No,Basic,Yes
+ECOM0727,52.0,Female,Desktop,Direct,8,8.8,10,0,2,No,Basic,No
+ECOM0728,22.0,Male,Desktop,Organic,8,7.4,7,2,2,No,,Yes
+ECOM0729,41.0,Female,Desktop,Paid Ads,6,6.4,3,2,1,Yes,Basic,No
+ECOM0730,49.0,Female,Desktop,Paid Ads,7,11.6,5,0,1,Yes,,Yes
+ECOM0731,52.0,Male,Desktop,Direct,5,5.2,6,3,4,No,Basic,Yes
+ECOM0732,38.0,Male,Desktop,,4,2.5,4,1,2,No,Gold,Yes
+ECOM0733,62.0,Male,Desktop,Email,2,4.2,4,1,0,No,Basic,Yes
+ECOM0734,55.0,Male,Mobile,Email,12,3.8,2,1,0,Yes,Basic,No
+ECOM0735,27.0,Male,Tablet,Organic,6,21.8,4,0,2,Yes,Silver,Yes
+ECOM0736,50.0,Male,Mobile,Direct,7,13.5,4,1,2,Yes,Basic,Yes
+ECOM0737,53.0,Female,Desktop,Organic,9,7.0,2,0,2,No,Gold,No
+ECOM0738,34.0,Male,Mobile,Paid Ads,5,3.9,5,0,1,No,Basic,No
+ECOM0739,53.0,Male,Mobile,Paid Ads,2,11.5,5,0,5,Yes,Silver,Yes
+ECOM0740,61.0,Female,Mobile,Social Media,6,6.9,7,1,1,No,Basic,No
+ECOM0741,57.0,Female,Mobile,Organic,5,5.2,2,2,1,No,Silver,No
+ECOM0742,54.0,Male,Mobile,Organic,7,6.9,3,1,1,No,Basic,Yes
+ECOM0743,48.0,Female,Mobile,Direct,7,5.3,1,3,1,No,Silver,No
+ECOM0744,30.0,Male,Mobile,Email,5,8.7,4,2,1,No,Basic,No
+ECOM0745,56.0,Other,Mobile,Organic,5,2.3,4,0,1,No,Silver,Yes
+ECOM0746,35.0,Male,Mobile,Paid Ads,7,8.7,3,0,2,No,Basic,No
+ECOM0747,43.0,Female,Tablet,Organic,7,5.3,2,0,4,Yes,Basic,Yes
+ECOM0748,33.0,Female,Mobile,Direct,5,11.7,6,0,3,No,Silver,Yes
+ECOM0749,33.0,Female,Mobile,Social Media,3,13.7,1,2,1,No,Basic,Yes
+ECOM0750,,Female,Mobile,Organic,4,15.6,4,2,2,No,Silver,No
+ECOM0751,64.0,Male,Mobile,Organic,6,22.9,6,3,0,Yes,Silver,Yes
+ECOM0752,25.0,Male,Mobile,Email,6,15.3,5,0,3,Yes,Basic,Yes
+ECOM0753,22.0,Female,Desktop,Social Media,8,11.5,2,1,1,No,Silver,No
+ECOM0754,62.0,Female,Tablet,Paid Ads,7,2.6,2,0,1,Yes,Basic,No
+ECOM0755,44.0,Male,Mobile,Social Media,8,0.7,8,0,0,Yes,Basic,No
+ECOM0756,39.0,Female,Desktop,Social Media,6,12.5,3,1,1,No,Basic,No
+ECOM0757,53.0,Male,Mobile,Organic,3,3.4,6,3,1,No,Basic,Yes
+ECOM0758,,Female,Mobile,Organic,4,32.9,4,1,2,Yes,Silver,Yes
+ECOM0759,24.0,Male,Mobile,Direct,4,1.8,7,0,3,Yes,Gold,Yes
+ECOM0760,53.0,Female,Mobile,Organic,3,11.1,7,2,4,No,Gold,Yes
+ECOM0761,26.0,Male,Mobile,Direct,5,7.4,4,2,1,No,Silver,Yes
+ECOM0762,44.0,Female,Desktop,Social Media,3,2.0,7,3,2,No,Basic,Yes
+ECOM0763,63.0,Male,Desktop,Organic,4,7.4,2,0,3,No,Basic,No
+ECOM0764,62.0,Female,Mobile,Organic,3,3.7,5,1,1,Yes,Basic,No
+ECOM0765,35.0,Female,Mobile,Organic,2,6.1,3,0,1,No,Silver,No
+ECOM0766,55.0,Male,Mobile,Paid Ads,3,6.2,6,1,1,No,Basic,No
+ECOM0767,47.0,Female,Mobile,Email,9,3.7,2,0,2,No,Gold,Yes
+ECOM0768,41.0,Female,Mobile,Social Media,6,5.0,3,1,0,No,Basic,No
+ECOM0769,24.0,Female,Desktop,Paid Ads,6,3.5,5,1,3,Yes,Basic,No
+ECOM0770,36.0,Female,Tablet,Email,9,1.3,3,1,0,Yes,Silver,No
+ECOM0771,49.0,Female,Mobile,Direct,6,7.0,5,4,5,No,Basic,Yes
+ECOM0772,65.0,Male,Mobile,Direct,4,15.2,2,0,2,Yes,Basic,No
+ECOM0773,18.0,Female,Desktop,Paid Ads,5,3.6,5,2,4,No,Basic,Yes
+ECOM0774,52.0,Male,Desktop,Paid Ads,6,20.2,3,0,2,No,Gold,No
+ECOM0775,58.0,Other,Mobile,Paid Ads,9,22.8,5,0,1,Yes,Basic,Yes
+ECOM0776,63.0,Female,Mobile,Email,6,4.7,6,0,3,No,Basic,No
+ECOM0777,38.0,Male,Desktop,Paid Ads,11,5.5,1,0,2,No,Basic,Yes
+ECOM0778,23.0,Male,Desktop,Organic,4,4.7,3,1,1,No,Basic,No
+ECOM0779,31.0,Male,Mobile,Paid Ads,4,2.6,6,1,0,Yes,Basic,No
+ECOM0780,58.0,Female,Desktop,Direct,7,5.5,6,0,0,Yes,Basic,Yes
+ECOM0781,60.0,Female,Mobile,Organic,12,5.1,3,1,2,Yes,Basic,No
+ECOM0782,48.0,Female,Desktop,Paid Ads,7,,3,0,1,Yes,Gold,No
+ECOM0783,23.0,Male,Mobile,Direct,5,7.2,5,1,4,No,Silver,Yes
+ECOM0784,23.0,Other,Mobile,Organic,6,2.5,1,0,3,No,Silver,No
+ECOM0785,40.0,Male,Mobile,Email,9,9.7,4,2,2,Yes,Basic,Yes
+ECOM0786,46.0,Female,Mobile,Direct,4,5.5,5,0,1,No,Basic,No
+ECOM0787,19.0,Male,Mobile,Direct,6,2.9,5,0,0,Yes,Basic,No
+ECOM0788,50.0,Female,Mobile,Organic,5,5.4,4,1,0,No,Basic,Yes
+ECOM0789,44.0,Male,Mobile,Social Media,5,7.3,1,0,0,No,Basic,No
+ECOM0790,18.0,Female,Mobile,Paid Ads,4,17.0,3,3,1,No,Basic,No
+ECOM0791,22.0,Male,Desktop,Organic,8,15.3,1,2,2,Yes,Basic,No
+ECOM0792,39.0,Male,Desktop,Social Media,3,4.4,4,4,1,No,Basic,No
+ECOM0793,52.0,Female,Desktop,Organic,4,5.8,5,1,2,No,Basic,Yes
+ECOM0794,57.0,Female,Mobile,Organic,6,3.4,6,2,2,Yes,Basic,Yes
+ECOM0795,38.0,Male,Mobile,Email,4,8.2,3,3,2,Yes,Silver,No
+ECOM0796,32.0,Female,Desktop,Paid Ads,7,4.6,5,1,0,No,Basic,No
+ECOM0797,64.0,Male,Mobile,Paid Ads,7,5.6,5,1,4,Yes,Silver,Yes
+ECOM0798,40.0,Male,Mobile,Paid Ads,7,12.8,4,1,0,No,Basic,No
+ECOM0799,33.0,Male,Tablet,Social Media,2,2.5,3,0,1,Yes,Gold,No
+ECOM0800,39.0,Female,Tablet,Organic,8,15.4,5,0,3,Yes,Basic,Yes
+ECOM0801,18.0,Female,Mobile,Organic,6,8.7,5,3,1,No,Basic,Yes
+ECOM0802,32.0,Female,Desktop,Organic,4,14.9,5,1,1,No,Silver,Yes
+ECOM0803,42.0,Male,Mobile,Social Media,3,10.7,6,0,1,Yes,Basic,Yes
+ECOM0804,62.0,Female,Desktop,Organic,6,12.0,3,2,2,Yes,Basic,No
+ECOM0805,53.0,Female,Mobile,Organic,7,6.7,3,3,1,No,Basic,No
+ECOM0806,55.0,Female,Mobile,Organic,2,2.8,5,2,0,No,Gold,No
+ECOM0807,44.0,Male,Mobile,Paid Ads,7,4.1,2,1,1,No,Silver,Yes
+ECOM0808,23.0,Female,Mobile,Email,8,3.5,2,4,3,Yes,Basic,Yes
+ECOM0809,36.0,Male,Desktop,Direct,3,1.0,5,0,2,No,Silver,No
+ECOM0810,65.0,Male,Mobile,Paid Ads,12,12.8,3,0,3,Yes,Basic,No
+ECOM0811,20.0,Male,Desktop,Email,5,6.1,8,3,2,Yes,Basic,Yes
+ECOM0812,60.0,Other,Desktop,Organic,10,3.3,4,2,1,Yes,Basic,Yes
+ECOM0813,50.0,Male,Mobile,Email,2,22.2,4,1,1,Yes,Basic,No
+ECOM0814,31.0,Male,Desktop,Organic,4,28.4,5,2,1,No,Gold,Yes
+ECOM0815,55.0,Female,Mobile,Social Media,11,2.2,3,1,0,Yes,Silver,No
+ECOM0816,58.0,Male,Mobile,Social Media,8,5.5,4,1,0,No,Gold,No
+ECOM0817,20.0,Male,Mobile,Social Media,6,5.3,4,0,0,No,Silver,Yes
+ECOM0818,23.0,Male,Desktop,Organic,5,3.1,5,1,1,Yes,Basic,Yes
+ECOM0819,49.0,Male,Desktop,Paid Ads,3,12.6,3,2,2,No,Silver,Yes
+ECOM0820,65.0,Other,Desktop,Direct,4,1.0,3,1,1,No,Basic,No
+ECOM0821,19.0,Male,Desktop,Paid Ads,7,18.7,4,4,6,Yes,Silver,Yes
+ECOM0822,49.0,Female,Tablet,Email,9,6.9,4,2,1,Yes,Basic,No
+ECOM0823,24.0,Female,Mobile,Email,7,21.1,2,1,0,No,Silver,Yes
+ECOM0824,49.0,Female,Desktop,Organic,6,6.4,5,2,1,No,Silver,Yes
+ECOM0825,47.0,Female,Mobile,Paid Ads,4,5.3,6,1,2,No,Basic,Yes
+ECOM0826,22.0,Female,Mobile,Email,4,13.2,3,2,2,No,Basic,No
+ECOM0827,50.0,Female,Mobile,Organic,2,21.0,4,5,3,Yes,Basic,Yes
+ECOM0828,61.0,Female,Mobile,Social Media,7,18.9,4,1,0,No,Basic,No
+ECOM0829,59.0,Male,Mobile,Direct,5,1.5,7,0,1,Yes,Silver,Yes
+ECOM0830,19.0,Female,Mobile,Email,9,15.8,2,0,1,Yes,Basic,No
+ECOM0831,29.0,Male,Mobile,Social Media,8,5.1,4,1,2,No,Basic,No
+ECOM0832,29.0,Male,Mobile,Email,10,6.0,3,2,0,Yes,Basic,Yes
+ECOM0833,39.0,Female,Desktop,Social Media,6,5.0,4,1,1,No,Basic,No
+ECOM0834,24.0,Female,Desktop,Social Media,4,4.1,3,0,1,Yes,Basic,No
+ECOM0835,59.0,Female,Mobile,Social Media,6,5.6,6,1,2,No,Silver,No
+ECOM0836,55.0,Other,Mobile,Social Media,5,3.0,4,1,1,No,Silver,No
+ECOM0837,56.0,Female,Mobile,Paid Ads,4,15.9,3,3,1,No,Gold,Yes
+ECOM0838,27.0,Male,Mobile,Organic,8,10.6,4,0,2,No,Basic,No
+ECOM0839,18.0,Male,Desktop,Paid Ads,7,7.8,4,1,2,Yes,Basic,No
+ECOM0840,61.0,Other,Mobile,Social Media,4,5.0,4,0,4,No,Basic,No
+ECOM0841,31.0,Female,Desktop,Paid Ads,4,4.3,5,3,1,No,Basic,Yes
+ECOM0842,49.0,Female,Desktop,Paid Ads,7,9.0,4,2,0,No,Basic,Yes
+ECOM0843,,Female,Mobile,Paid Ads,8,8.0,5,0,1,Yes,Basic,No
+ECOM0844,19.0,Female,Desktop,Email,7,13.8,5,0,1,Yes,Basic,No
+ECOM0845,18.0,Female,Mobile,Direct,4,4.4,1,1,0,No,Basic,No
+ECOM0846,18.0,Male,Desktop,Email,6,4.1,4,1,3,No,Basic,No
+ECOM0847,25.0,Male,Desktop,Paid Ads,8,10.3,1,0,0,No,Basic,No
+ECOM0848,20.0,Male,Desktop,Paid Ads,2,11.8,4,4,0,No,Silver,No
+ECOM0849,57.0,Male,Desktop,Organic,10,27.1,8,1,1,No,Basic,Yes
+ECOM0850,47.0,Female,Desktop,Social Media,8,1.5,6,2,1,No,Silver,Yes
+ECOM0851,65.0,Male,Tablet,Social Media,6,16.4,3,0,3,No,Basic,No
+ECOM0852,56.0,Male,Mobile,Organic,4,7.3,4,2,0,Yes,Basic,No
+ECOM0853,64.0,Male,Desktop,Social Media,6,4.6,4,0,1,No,Basic,No
+ECOM0854,29.0,Male,Desktop,Social Media,7,9.1,2,1,1,No,Basic,No
+ECOM0855,31.0,Female,Mobile,Email,7,8.8,4,1,2,Yes,Basic,Yes
+ECOM0856,58.0,Female,Desktop,Organic,8,4.7,5,1,0,Yes,Silver,Yes
+ECOM0857,29.0,Female,Mobile,Paid Ads,7,1.6,3,1,1,No,Silver,No
+ECOM0858,20.0,Female,Mobile,Social Media,8,16.5,2,0,2,No,Basic,No
+ECOM0859,50.0,Male,Mobile,Paid Ads,5,3.8,4,1,1,Yes,Basic,No
+ECOM0860,56.0,Female,Mobile,Organic,5,3.4,1,1,0,Yes,Basic,No
+ECOM0861,64.0,Male,Desktop,Social Media,4,4.1,4,1,1,Yes,Gold,Yes
+ECOM0862,62.0,Male,Mobile,Organic,5,11.4,8,3,1,No,Basic,Yes
+ECOM0863,23.0,Female,Mobile,Paid Ads,8,5.1,2,1,1,No,Basic,Yes
+ECOM0864,55.0,Female,Mobile,Social Media,7,4.2,2,1,3,No,Basic,No
+ECOM0865,58.0,Male,Mobile,Direct,6,8.6,2,1,3,No,Silver,No
+ECOM0866,51.0,Male,Desktop,Social Media,3,7.8,4,2,3,Yes,Basic,No
+ECOM0867,57.0,Female,Desktop,Email,4,4.2,8,5,3,Yes,Basic,Yes
+ECOM0868,58.0,Female,Mobile,Organic,8,1.6,5,2,0,No,Basic,No
+ECOM0869,39.0,Male,Mobile,Email,1,11.3,1,2,0,No,Silver,Yes
+ECOM0870,19.0,Female,Mobile,Social Media,8,7.9,7,2,0,No,Basic,No
+ECOM0871,39.0,Male,Mobile,Social Media,10,1.1,1,0,2,Yes,Gold,No
+ECOM0872,27.0,Female,Mobile,Organic,7,18.0,3,0,3,No,Gold,Yes
+ECOM0873,23.0,Female,Mobile,Organic,9,1.0,5,1,1,Yes,Basic,No
+ECOM0874,23.0,Male,Mobile,Organic,5,3.6,3,1,2,No,Gold,Yes
+ECOM0875,51.0,Male,Mobile,Direct,9,3.8,3,1,2,No,Silver,No
+ECOM0876,42.0,Male,Mobile,Social Media,11,4.3,5,0,1,No,Basic,No
+ECOM0877,43.0,Female,Mobile,Organic,7,4.2,4,1,0,No,Silver,Yes
+ECOM0878,53.0,Other,Desktop,Direct,8,2.4,2,0,1,No,Basic,No
+ECOM0879,44.0,Female,Desktop,Organic,6,7.4,5,1,2,No,Basic,Yes
+ECOM0880,48.0,Female,Mobile,Social Media,6,12.5,4,0,1,No,Basic,Yes
+ECOM0881,22.0,Female,Desktop,Paid Ads,8,7.3,3,1,3,No,Silver,No
+ECOM0882,58.0,Female,Desktop,Direct,8,8.2,2,2,1,No,Gold,Yes
+ECOM0883,39.0,Male,Mobile,Paid Ads,6,5.2,4,2,4,No,Basic,No
+ECOM0884,25.0,Female,Mobile,Social Media,7,7.1,4,2,0,No,Silver,No
+ECOM0885,57.0,Male,Mobile,,5,8.7,5,1,0,No,Silver,Yes
+ECOM0886,53.0,Female,Desktop,Organic,5,10.6,4,2,1,No,Gold,No
+ECOM0887,20.0,Other,Mobile,Direct,5,3.9,2,1,2,Yes,Basic,No
+ECOM0888,27.0,Female,Desktop,Direct,2,3.5,3,0,1,No,Basic,No
+ECOM0889,18.0,Male,Mobile,Direct,11,0.7,5,3,3,No,Basic,Yes
+ECOM0890,30.0,Female,Mobile,Organic,10,21.4,4,0,2,Yes,Basic,Yes
+ECOM0891,22.0,Female,Tablet,Organic,3,20.5,3,1,3,Yes,Basic,Yes
+ECOM0892,52.0,Male,Mobile,Paid Ads,8,6.3,5,3,2,Yes,Basic,Yes
+ECOM0893,43.0,Male,Desktop,Email,4,6.6,7,1,0,No,Basic,No
+ECOM0894,65.0,Male,Tablet,Email,8,17.2,3,2,3,Yes,Gold,Yes
+ECOM0895,53.0,Female,Desktop,Direct,5,2.4,4,0,4,No,Basic,Yes
+ECOM0896,47.0,Male,Mobile,Email,5,3.2,5,0,2,Yes,Basic,No
+ECOM0897,42.0,Male,Desktop,Social Media,10,17.9,3,3,0,Yes,Silver,Yes
+ECOM0898,20.0,Male,Mobile,Social Media,8,5.2,5,1,1,Yes,Basic,Yes
+ECOM0899,21.0,Female,Mobile,Organic,6,2.9,4,1,3,Yes,Silver,No
+ECOM0900,47.0,Male,Desktop,Organic,4,9.0,5,1,1,No,Silver,Yes
+ECOM0901,,Male,Desktop,Organic,7,3.9,4,0,1,No,Basic,No
+ECOM0902,20.0,Male,Mobile,Paid Ads,6,15.9,4,0,2,No,Basic,Yes
+ECOM0903,28.0,Female,Mobile,Paid Ads,6,7.1,2,3,1,No,Basic,No
+ECOM0904,60.0,Female,Desktop,Email,4,4.1,5,2,0,Yes,Basic,Yes
+ECOM0905,40.0,Male,Desktop,Social Media,3,4.2,7,2,1,No,Basic,Yes
+ECOM0906,52.0,Male,Mobile,Paid Ads,8,8.7,4,0,0,No,Basic,No
+ECOM0907,37.0,Male,Desktop,Paid Ads,7,5.7,4,0,4,No,Basic,No
+ECOM0908,26.0,Female,Mobile,Direct,7,5.1,5,2,2,No,Basic,Yes
+ECOM0909,35.0,Female,Mobile,Email,10,10.9,3,1,1,Yes,Basic,Yes
+ECOM0910,22.0,Male,Desktop,Paid Ads,3,17.3,4,1,0,Yes,Basic,Yes
+ECOM0911,54.0,Female,Tablet,Email,4,9.9,3,0,1,Yes,Basic,No
+ECOM0912,26.0,Female,Mobile,Social Media,12,3.7,2,1,1,No,Basic,Yes
+ECOM0913,36.0,Male,Mobile,Direct,3,2.7,3,0,1,No,Silver,No
+ECOM0914,65.0,Male,Mobile,Social Media,8,10.5,1,1,1,No,Gold,No
+ECOM0915,46.0,Male,Desktop,Social Media,8,9.9,3,4,2,Yes,Silver,Yes
+ECOM0916,40.0,Female,Mobile,Social Media,6,4.9,5,1,0,No,Basic,No
+ECOM0917,44.0,Female,Mobile,Email,7,5.7,3,0,2,No,Basic,No
+ECOM0918,55.0,Male,Tablet,Email,11,3.9,3,1,2,Yes,Silver,Yes
+ECOM0919,30.0,Female,Mobile,Paid Ads,6,2.8,5,2,3,Yes,Silver,Yes
+ECOM0920,48.0,Female,Mobile,Social Media,4,4.1,3,2,1,No,Gold,No
+ECOM0921,59.0,Female,Mobile,Organic,5,0.5,4,2,0,No,Basic,No
+ECOM0922,45.0,Male,Desktop,Direct,4,14.0,4,1,1,Yes,Basic,No
+ECOM0923,39.0,Male,Mobile,Social Media,5,2.1,4,1,3,Yes,Basic,No
+ECOM0924,24.0,Male,Mobile,Direct,4,6.4,4,0,4,Yes,Gold,Yes
+ECOM0925,29.0,Male,Mobile,Organic,8,0.9,4,1,3,No,Silver,No
+ECOM0926,63.0,Female,Desktop,Email,3,9.7,2,1,0,No,Silver,No
+ECOM0927,43.0,Female,Desktop,Email,5,11.7,2,0,1,Yes,Silver,Yes
+ECOM0928,32.0,Female,Mobile,Paid Ads,8,6.8,4,2,2,No,Gold,Yes
+ECOM0929,38.0,Female,Mobile,Organic,7,6.1,2,1,0,No,Basic,No
+ECOM0930,45.0,Female,Desktop,Direct,3,3.9,4,4,1,Yes,Gold,Yes
+ECOM0931,43.0,Female,Mobile,Email,12,13.8,5,3,3,Yes,Gold,Yes
+ECOM0932,51.0,Female,Mobile,Email,4,1.7,2,0,1,Yes,Silver,No
+ECOM0933,30.0,Male,Mobile,Email,6,4.6,10,3,1,Yes,Gold,Yes
+ECOM0934,49.0,Male,Mobile,Organic,5,3.5,5,1,2,No,Basic,No
+ECOM0935,39.0,Female,Mobile,Email,5,3.4,6,1,2,No,Silver,No
+ECOM0936,63.0,Female,Mobile,Organic,7,,3,1,1,No,Basic,Yes
+ECOM0937,25.0,Male,Mobile,Social Media,7,5.9,5,1,2,Yes,Silver,Yes
+ECOM0938,25.0,Male,Mobile,Paid Ads,5,3.8,4,0,1,No,Silver,No
+ECOM0939,40.0,Male,Desktop,Email,4,8.1,4,1,3,Yes,Silver,Yes
+ECOM0940,42.0,Female,Mobile,Organic,3,7.6,2,0,0,Yes,Basic,No
+ECOM0941,51.0,Male,Mobile,Organic,2,11.5,2,2,2,Yes,Silver,Yes
+ECOM0942,37.0,Female,Desktop,Organic,3,8.7,3,2,4,No,Gold,Yes
+ECOM0943,61.0,Female,Mobile,Organic,7,6.1,5,1,0,No,Silver,No
+ECOM0944,40.0,Female,Desktop,Email,6,6.4,4,2,3,No,Basic,Yes
+ECOM0945,24.0,Female,Mobile,Organic,3,8.5,6,2,1,No,Silver,No
+ECOM0946,23.0,Female,Desktop,Direct,1,3.1,5,1,0,Yes,Silver,Yes
+ECOM0947,64.0,Female,Mobile,Organic,8,7.5,4,2,4,No,Basic,Yes
+ECOM0948,24.0,Male,Mobile,Organic,10,17.1,1,0,0,No,Basic,Yes
+ECOM0949,63.0,Female,Mobile,Direct,7,6.8,1,0,0,No,Silver,Yes
+ECOM0950,31.0,Female,Mobile,Social Media,7,5.0,7,1,0,No,Silver,Yes
+ECOM0951,22.0,Female,Mobile,Social Media,5,4.9,5,0,1,Yes,Basic,No
+ECOM0952,32.0,Female,Desktop,Direct,6,8.2,4,2,1,No,Basic,Yes
+ECOM0953,47.0,Female,Desktop,Direct,4,7.3,9,1,1,No,Gold,Yes
+ECOM0954,38.0,Female,Mobile,Paid Ads,2,10.0,3,2,3,Yes,Gold,Yes
+ECOM0955,55.0,Female,Desktop,Organic,4,4.0,2,2,2,Yes,Basic,No
+ECOM0956,47.0,Male,Desktop,Email,8,5.6,4,0,0,Yes,Gold,Yes
+ECOM0957,37.0,Male,Desktop,Direct,4,11.1,5,0,3,No,Basic,No
+ECOM0958,48.0,Male,Desktop,Direct,6,11.7,3,1,2,No,Basic,Yes
+ECOM0959,64.0,Male,Desktop,Organic,4,11.7,5,1,1,Yes,Silver,Yes
+ECOM0960,37.0,Male,Mobile,Social Media,9,10.3,4,2,1,Yes,Basic,Yes
+ECOM0961,25.0,Other,Desktop,Social Media,9,10.6,7,0,1,No,Basic,Yes
+ECOM0962,37.0,Male,Desktop,Organic,7,7.5,4,1,0,No,Gold,No
+ECOM0963,58.0,Male,Mobile,Paid Ads,5,2.0,5,0,3,Yes,Basic,No
+ECOM0964,28.0,Male,Mobile,Organic,2,2.2,1,4,2,Yes,Basic,Yes
+ECOM0965,63.0,Male,Mobile,Social Media,6,6.7,5,1,0,No,Basic,Yes
+ECOM0966,46.0,Female,Tablet,Organic,6,6.9,4,2,0,No,Basic,No
+ECOM0967,46.0,Female,Mobile,Email,8,3.3,5,2,2,No,Silver,Yes
+ECOM0968,33.0,Female,Desktop,Organic,4,3.5,4,1,2,No,Basic,No
+ECOM0969,62.0,Female,Desktop,Social Media,2,6.0,2,0,2,No,Basic,No
+ECOM0970,19.0,Male,Tablet,Organic,8,23.4,4,2,1,Yes,Basic,Yes
+ECOM0971,32.0,Female,Mobile,Direct,6,2.9,3,3,1,No,Silver,Yes
+ECOM0972,38.0,Male,Desktop,Organic,2,4.8,3,1,1,No,Gold,Yes
+ECOM0973,40.0,Male,Desktop,Email,5,11.5,2,0,2,No,Basic,No
+ECOM0974,40.0,Male,Mobile,Organic,7,10.2,2,1,2,No,Gold,No
+ECOM0975,25.0,Female,Desktop,Organic,3,7.9,5,0,0,Yes,Gold,Yes
+ECOM0976,28.0,Female,Mobile,Organic,10,1.3,6,3,0,No,Basic,No
+ECOM0977,22.0,Male,Desktop,Organic,5,5.4,4,3,3,No,Basic,Yes
+ECOM0978,45.0,Male,Mobile,Organic,6,19.5,8,0,2,Yes,Basic,Yes
+ECOM0979,34.0,Other,Mobile,Email,3,3.4,3,2,0,No,Gold,No
+ECOM0980,45.0,Male,Mobile,Paid Ads,7,3.3,4,0,1,No,Basic,No
+ECOM0981,46.0,Male,Mobile,Organic,6,16.6,5,4,1,No,Basic,Yes
+ECOM0982,51.0,Female,Mobile,Social Media,6,6.0,3,2,4,No,Silver,No
+ECOM0983,44.0,Female,Desktop,Email,6,1.4,3,2,0,Yes,Silver,Yes
+ECOM0984,49.0,Female,Mobile,Organic,10,2.6,2,0,1,Yes,Basic,No
+ECOM0985,46.0,Male,Mobile,Social Media,9,4.1,4,2,1,Yes,Basic,No
+ECOM0986,49.0,Male,Desktop,Organic,1,7.7,5,2,1,No,Basic,No
+ECOM0987,47.0,Female,Desktop,Organic,3,5.5,3,0,1,No,Gold,No
+ECOM0988,33.0,Male,Mobile,Social Media,3,3.2,4,1,1,No,Silver,No
+ECOM0989,29.0,Female,Desktop,Direct,8,5.6,3,2,2,Yes,Basic,No
+ECOM0990,55.0,Female,Mobile,Direct,6,3.4,3,3,0,No,Silver,No
+ECOM0991,34.0,Female,Desktop,Direct,7,,4,0,1,No,Basic,Yes
+ECOM0992,44.0,Female,Mobile,Social Media,7,2.4,5,1,0,No,Gold,No
+ECOM0993,27.0,Male,Desktop,Organic,7,4.5,7,2,0,No,Basic,No
+ECOM0994,38.0,Female,Tablet,Social Media,5,4.0,2,0,0,No,Basic,No
+ECOM0995,43.0,Male,Desktop,Organic,9,4.1,4,0,1,Yes,Basic,No
+ECOM0996,48.0,Male,Mobile,Organic,7,2.7,3,1,2,Yes,Basic,Yes
+ECOM0997,43.0,Female,Desktop,Organic,3,15.8,6,2,0,Yes,Silver,Yes
+ECOM0998,35.0,Female,Mobile,Social Media,5,24.5,4,1,3,Yes,Basic,Yes
+ECOM0999,64.0,Male,Desktop,Social Media,3,8.3,4,0,1,No,Basic,No
+ECOM1000,42.0,Female,Desktop,Organic,3,7.8,6,0,0,Yes,Silver,No
+ECOM1001,56.0,Male,Tablet,Paid Ads,5,1.6,2,0,1,Yes,Basic,No
+ECOM1002,53.0,Female,Mobile,Social Media,8,15.5,7,0,1,Yes,Basic,Yes
+ECOM1003,44.0,Male,Mobile,Direct,2,3.4,5,1,2,No,Basic,No
+ECOM1004,60.0,Male,Mobile,Organic,5,1.5,4,0,1,No,Gold,No
+ECOM1005,24.0,Female,Mobile,Email,6,9.4,7,0,1,No,Silver,Yes
+ECOM1006,62.0,Female,Mobile,Organic,6,12.9,4,0,0,No,Silver,No
+ECOM1007,58.0,Male,Mobile,Email,6,15.4,4,0,2,No,Silver,No
+ECOM1008,42.0,Female,Desktop,Organic,9,4.6,5,0,2,No,Basic,No
+ECOM1009,53.0,Female,Mobile,Organic,5,4.2,1,0,0,No,Basic,No
+ECOM1010,42.0,Female,Mobile,Email,5,7.4,4,2,1,No,Silver,Yes
+ECOM1011,30.0,Female,Mobile,Organic,2,5.5,6,1,1,No,Basic,No
+ECOM1012,56.0,Male,Desktop,Organic,6,9.5,6,1,1,Yes,Gold,No
+ECOM1013,29.0,Male,Desktop,Direct,3,7.5,6,3,0,No,Basic,Yes
+ECOM1014,33.0,Female,Mobile,Organic,8,3.2,5,1,1,No,Basic,No
+ECOM1015,42.0,Male,Mobile,Email,6,15.8,9,1,3,Yes,Basic,Yes
+ECOM1016,58.0,Female,Mobile,Email,2,9.6,5,1,1,No,Basic,No
+ECOM1017,36.0,Female,Mobile,Organic,2,12.7,3,1,3,No,Silver,No
+ECOM1018,41.0,Male,Mobile,Social Media,5,3.2,4,1,1,No,Silver,No
+ECOM1019,19.0,Other,Mobile,Organic,8,9.4,3,1,0,No,Silver,Yes
+ECOM1020,23.0,Female,Desktop,Paid Ads,3,11.2,2,0,1,No,Gold,Yes
+ECOM1021,20.0,Female,Mobile,Organic,7,7.3,5,2,0,No,Basic,Yes
+ECOM1022,21.0,Male,Desktop,Organic,5,2.7,8,1,2,No,Basic,Yes
+ECOM1023,59.0,Male,Mobile,Social Media,1,6.8,4,1,2,Yes,Gold,No
+ECOM1024,58.0,Female,Tablet,Direct,5,10.5,2,1,2,Yes,Basic,No
+ECOM1025,57.0,Female,Tablet,Paid Ads,7,13.3,8,0,1,No,Basic,Yes
+ECOM1026,20.0,Male,Desktop,Direct,9,1.8,6,1,1,No,Basic,No
+ECOM1027,21.0,Female,Mobile,Paid Ads,5,7.2,4,0,0,No,Silver,No
+ECOM1028,31.0,Female,Mobile,Paid Ads,7,2.2,3,2,1,No,Silver,Yes
+ECOM1029,45.0,Female,Desktop,Email,4,10.6,5,1,0,Yes,Basic,No
+ECOM1030,34.0,Female,Desktop,Direct,10,12.4,5,2,1,No,Basic,Yes
+ECOM1031,41.0,Female,Mobile,Email,6,3.0,3,1,1,No,Basic,Yes
+ECOM1032,26.0,Male,,Social Media,9,2.6,5,1,1,No,Basic,No
+ECOM1033,53.0,Male,Mobile,Paid Ads,6,4.0,2,0,3,Yes,Basic,Yes
+ECOM1034,33.0,Male,Desktop,Email,5,5.7,2,1,2,No,Silver,No
+ECOM1035,21.0,Other,Desktop,Organic,8,3.6,4,0,3,No,Gold,No
+ECOM1036,53.0,Female,Desktop,Social Media,3,11.2,5,1,1,No,Silver,No
+ECOM1037,61.0,Female,Desktop,Social Media,5,13.3,6,2,3,Yes,Silver,Yes
+ECOM1038,18.0,Male,Mobile,Direct,3,6.9,5,1,4,Yes,Gold,Yes
+ECOM1039,38.0,Female,Mobile,Social Media,9,3.7,8,0,2,Yes,Silver,No
+ECOM1040,57.0,Male,Mobile,Paid Ads,9,5.5,4,4,0,No,Basic,No
+ECOM1041,51.0,Male,Desktop,Social Media,11,6.9,5,1,2,No,Silver,No
+ECOM1042,59.0,Female,Mobile,Paid Ads,5,5.4,2,2,1,No,Basic,Yes
+ECOM1043,37.0,Female,Mobile,Organic,4,6.1,5,4,1,No,Basic,Yes
+ECOM1044,35.0,Female,Mobile,Direct,6,12.7,3,1,1,Yes,Basic,Yes
+ECOM1045,52.0,Female,Mobile,Email,3,3.5,3,1,1,Yes,Silver,Yes
+ECOM1046,25.0,Female,Mobile,Organic,5,21.2,7,0,4,No,Gold,Yes
+ECOM1047,29.0,Female,Mobile,Organic,7,7.1,2,3,0,No,Silver,No
+ECOM1048,46.0,Male,Mobile,Organic,5,5.2,3,0,0,No,Basic,No
+ECOM1049,50.0,Male,Desktop,Social Media,7,3.5,4,1,0,No,Basic,Yes
+ECOM1050,23.0,Male,Mobile,Paid Ads,7,3.7,4,1,0,No,Silver,No
+ECOM1051,42.0,Female,Mobile,Direct,6,6.5,4,2,2,No,Silver,No
+ECOM1052,35.0,Female,Mobile,Paid Ads,3,7.1,4,1,3,No,Basic,Yes
+ECOM1053,42.0,Female,Desktop,Email,5,5.0,4,2,4,Yes,Basic,No
+ECOM1054,64.0,Female,Mobile,Social Media,5,2.1,4,1,2,Yes,Basic,No
+ECOM1055,21.0,Male,Desktop,Paid Ads,6,6.5,8,0,1,No,Gold,Yes
+ECOM1056,65.0,Female,Desktop,Direct,9,3.7,2,2,0,No,Basic,No
+ECOM1057,39.0,Female,Desktop,Social Media,3,1.4,6,2,2,Yes,Silver,No
+ECOM1058,55.0,Male,Mobile,Direct,7,9.8,6,0,1,Yes,Basic,No
+ECOM1059,38.0,Female,Desktop,Social Media,7,1.6,10,1,4,No,Gold,Yes
+ECOM1060,32.0,Female,Mobile,Paid Ads,6,4.9,1,4,3,Yes,Basic,Yes
+ECOM1061,54.0,Female,Mobile,Direct,7,5.9,5,1,2,No,Silver,No
+ECOM1062,51.0,Male,Mobile,Paid Ads,6,14.5,4,1,2,No,Silver,No
+ECOM1063,24.0,Male,Mobile,Organic,6,1.4,6,1,1,No,Silver,Yes
+ECOM1064,51.0,Female,Mobile,Email,10,10.5,3,0,1,Yes,Silver,Yes
+ECOM1065,54.0,Male,Mobile,Organic,5,11.6,2,1,0,No,Basic,No
+ECOM1066,36.0,Male,Mobile,Paid Ads,6,17.4,3,1,0,No,Basic,No
+ECOM1067,62.0,Male,Mobile,Social Media,7,13.0,4,4,1,Yes,Basic,No
+ECOM1068,48.0,Female,Mobile,Paid Ads,7,6.1,1,1,1,No,Silver,No
+ECOM1069,34.0,Female,Desktop,Direct,7,10.8,4,3,0,Yes,Silver,No
+ECOM1070,18.0,Male,Mobile,Organic,5,,1,0,2,No,Basic,Yes
+ECOM1071,50.0,Female,Desktop,Social Media,8,1.1,3,3,1,No,Silver,No
+ECOM1072,28.0,Male,Mobile,Paid Ads,9,2.1,5,2,2,No,Basic,No
+ECOM1073,54.0,Male,Mobile,Social Media,6,7.6,4,1,0,No,Basic,No
+ECOM1074,43.0,Female,Mobile,Organic,8,11.5,4,2,3,No,Basic,Yes
+ECOM1075,40.0,Male,Mobile,Organic,7,9.5,2,0,2,No,Silver,No
+ECOM1076,25.0,Male,Mobile,Social Media,7,8.0,1,2,1,No,Basic,No
+ECOM1077,52.0,Male,Mobile,Paid Ads,9,17.2,3,2,2,Yes,Gold,Yes
+ECOM1078,25.0,Female,Mobile,Email,6,5.0,7,2,2,No,Silver,Yes
+ECOM1079,38.0,Male,Mobile,Organic,4,3.6,1,3,1,No,Basic,No
+ECOM1080,58.0,Male,Mobile,Social Media,8,4.3,2,2,0,No,Basic,No
+ECOM1081,62.0,Male,Mobile,Social Media,7,7.7,3,2,1,No,Silver,Yes
+ECOM1082,65.0,Male,Mobile,Organic,9,5.9,6,1,3,Yes,Gold,Yes
+ECOM1083,63.0,Male,Mobile,Paid Ads,5,11.9,3,2,2,Yes,Basic,Yes
+ECOM1084,44.0,Female,Mobile,Social Media,8,3.8,5,2,3,Yes,Basic,No
+ECOM1085,27.0,Female,Mobile,Email,11,8.4,6,1,3,No,Basic,No
+ECOM1086,58.0,Female,Mobile,Direct,7,10.8,4,0,2,Yes,Basic,Yes
+ECOM1087,56.0,Male,Mobile,Email,7,15.0,4,1,2,Yes,Basic,Yes
+ECOM1088,65.0,Male,Tablet,Email,7,2.5,3,2,0,No,Silver,Yes
+ECOM1089,49.0,Male,Mobile,Organic,3,4.3,3,1,0,No,Basic,Yes
+ECOM1090,24.0,Female,Mobile,Organic,8,5.6,2,0,1,No,Silver,No
+ECOM1091,42.0,Male,Mobile,Organic,14,1.9,5,1,0,Yes,Basic,No
+ECOM1092,39.0,Male,Tablet,Paid Ads,5,8.0,3,2,2,Yes,Silver,Yes
+ECOM1093,58.0,Female,Mobile,Paid Ads,7,7.9,5,1,3,No,Gold,Yes
+ECOM1094,36.0,Male,Mobile,Organic,9,7.5,6,1,3,Yes,Basic,Yes
+ECOM1095,33.0,Male,Tablet,Organic,5,5.4,3,0,1,No,Basic,No
+ECOM1096,21.0,Male,Mobile,Social Media,4,13.9,5,0,2,No,Basic,Yes
+ECOM1097,58.0,Female,Tablet,Email,9,4.3,3,2,1,Yes,Basic,Yes
+ECOM1098,54.0,Male,Mobile,Email,8,13.1,3,2,1,No,Silver,No
+ECOM1099,19.0,Male,Desktop,Paid Ads,6,4.3,1,0,2,No,Silver,No
+ECOM1100,38.0,Male,Mobile,Direct,6,2.4,2,1,1,Yes,Silver,No
+ECOM1101,41.0,Male,Mobile,Social Media,9,6.1,3,2,2,No,Gold,Yes
+ECOM1102,40.0,Other,Desktop,Paid Ads,6,7.0,6,1,0,No,Basic,Yes
+ECOM1103,62.0,Female,Mobile,Email,5,8.5,4,2,0,Yes,Basic,No
+ECOM1104,25.0,Male,Tablet,Social Media,6,0.8,3,1,2,No,Basic,No
+ECOM1105,32.0,Female,Mobile,Direct,7,4.9,4,4,1,No,Silver,Yes
+ECOM1106,26.0,Other,Desktop,Organic,4,20.3,6,2,1,No,Basic,Yes
+ECOM1107,29.0,Female,Tablet,Paid Ads,7,4.0,6,3,1,No,Basic,Yes
+ECOM1108,61.0,Female,Mobile,Paid Ads,5,11.6,5,0,1,No,Gold,No
+ECOM1109,63.0,Male,Desktop,Direct,4,33.3,2,1,1,No,Basic,Yes
+ECOM1110,20.0,Female,Mobile,Email,6,22.7,1,0,2,No,Basic,Yes
+ECOM1111,48.0,Male,Desktop,Social Media,5,2.7,2,1,0,No,Basic,No
+ECOM1112,29.0,Female,Mobile,Paid Ads,6,11.0,3,2,2,Yes,Basic,Yes
+ECOM1113,27.0,Other,Mobile,Paid Ads,6,11.4,1,0,0,Yes,Basic,No
+ECOM1114,32.0,Male,Desktop,Email,5,9.8,3,0,2,Yes,Basic,Yes
+ECOM1115,27.0,Female,Mobile,Paid Ads,4,2.4,3,1,1,Yes,Basic,No
+ECOM1116,41.0,Male,Mobile,Organic,7,7.4,5,2,0,No,Silver,No
+ECOM1117,65.0,Female,Mobile,Email,5,7.4,1,1,3,Yes,Basic,No
+ECOM1118,46.0,Male,Desktop,Direct,8,2.1,6,0,0,No,Silver,Yes
+ECOM1119,52.0,Male,Mobile,Social Media,7,5.2,2,1,2,No,Silver,Yes
+ECOM1120,41.0,Male,Desktop,Email,3,7.6,5,0,0,Yes,Silver,No
+ECOM1121,18.0,Female,Tablet,Direct,5,6.0,4,1,1,No,Gold,Yes
+ECOM1122,22.0,Female,Mobile,Paid Ads,7,10.3,5,3,2,No,Basic,No
+ECOM1123,30.0,Male,Mobile,Direct,8,5.1,6,1,2,Yes,Basic,Yes
+ECOM1124,29.0,Male,Desktop,Social Media,4,6.9,2,2,2,Yes,Basic,No
+ECOM1125,58.0,Male,Mobile,Direct,8,12.1,4,2,1,No,Basic,Yes
+ECOM1126,58.0,Female,Mobile,Organic,3,18.8,5,0,2,No,Silver,No
+ECOM1127,58.0,Female,Desktop,Email,4,2.3,1,1,0,No,Basic,No
+ECOM1128,48.0,Male,Mobile,Social Media,6,10.0,5,4,1,No,Basic,Yes
+ECOM1129,44.0,Female,Mobile,Paid Ads,8,4.5,2,1,2,No,Basic,No
+ECOM1130,49.0,Female,Desktop,Direct,6,8.5,4,0,5,No,Gold,Yes
+ECOM1131,37.0,Male,Mobile,Paid Ads,9,2.2,7,1,1,No,Basic,No
+ECOM1132,50.0,Female,Mobile,Email,8,14.1,6,0,2,No,Basic,Yes
+ECOM1133,56.0,Male,Mobile,Social Media,10,3.4,3,3,0,Yes,Gold,Yes
+ECOM1134,54.0,Female,Desktop,Email,11,12.2,3,1,2,No,Silver,Yes
+ECOM1135,47.0,Male,Desktop,Email,7,2.4,2,0,1,No,Basic,No
+ECOM1136,20.0,Male,Mobile,Organic,7,1.8,2,2,1,No,Basic,No
+ECOM1137,52.0,Male,Mobile,Email,5,5.5,2,0,0,No,Silver,No
+ECOM1138,35.0,Female,Mobile,Direct,4,7.5,9,1,1,No,Basic,Yes
+ECOM1139,53.0,Male,Mobile,Paid Ads,10,24.0,3,0,2,No,Gold,Yes
+ECOM1140,43.0,Male,Mobile,Paid Ads,9,7.3,4,0,0,No,Silver,No
+ECOM1141,60.0,Female,Tablet,Social Media,11,2.7,3,1,0,No,Silver,Yes
+ECOM1142,34.0,Female,Mobile,Email,8,10.9,6,3,1,No,Silver,Yes
+ECOM1143,62.0,Female,Desktop,Organic,4,15.6,4,1,2,No,Gold,Yes
+ECOM1144,58.0,Male,Mobile,Social Media,10,3.3,6,1,0,No,Basic,No
+ECOM1145,33.0,Male,Mobile,Social Media,10,11.9,4,1,0,No,Basic,No
+ECOM1146,41.0,Male,Mobile,Organic,5,14.4,3,1,0,No,Silver,No
+ECOM1147,43.0,Male,Mobile,Organic,6,11.1,4,2,1,No,Basic,No
+ECOM1148,54.0,Male,Desktop,Paid Ads,5,3.9,7,1,1,No,Silver,Yes
+ECOM1149,51.0,Female,Tablet,Social Media,7,7.5,5,1,2,No,Basic,No
+ECOM1150,58.0,Female,Desktop,Social Media,6,8.5,6,2,1,No,Basic,Yes
+ECOM1151,35.0,Male,Mobile,Organic,7,13.8,6,3,4,No,Basic,Yes
+ECOM1152,42.0,Female,Desktop,Email,10,4.1,3,1,2,No,Silver,Yes
+ECOM1153,38.0,Male,Mobile,Social Media,4,12.1,3,1,1,No,Basic,No
+ECOM1154,61.0,Male,Desktop,Social Media,7,5.8,3,2,2,No,Basic,Yes
+ECOM1155,32.0,Female,Mobile,Email,7,4.9,5,0,3,No,Basic,Yes
+ECOM1156,46.0,Male,Mobile,Organic,6,6.7,2,0,1,No,Basic,Yes
+ECOM1157,23.0,Female,Mobile,Direct,7,0.6,6,3,2,No,Silver,Yes
+ECOM1158,58.0,Other,Mobile,Organic,3,0.9,4,0,1,No,Gold,Yes
+ECOM1159,36.0,Male,Mobile,Social Media,8,1.2,5,2,1,No,Silver,Yes
+ECOM1160,34.0,Male,Desktop,Organic,6,8.8,6,1,0,No,Basic,Yes
+ECOM1161,45.0,Female,Desktop,Email,2,5.4,5,0,2,Yes,Basic,No
+ECOM1162,41.0,Female,Tablet,Social Media,3,3.9,1,0,1,No,Gold,No
+ECOM1163,58.0,Female,Mobile,Direct,4,6.3,5,2,1,No,Gold,No
+ECOM1164,43.0,Female,Mobile,Social Media,4,12.3,6,2,0,No,Silver,No
+ECOM1165,42.0,Female,Mobile,Email,6,6.1,3,0,0,Yes,Basic,No
+ECOM1166,23.0,Female,Mobile,Organic,5,2.7,5,0,0,Yes,Basic,Yes
+ECOM1167,19.0,Other,Mobile,Organic,9,26.4,4,0,0,No,Basic,Yes
+ECOM1168,37.0,Female,Mobile,Social Media,6,6.5,1,2,5,No,Basic,Yes
+ECOM1169,65.0,Female,Mobile,Email,6,14.5,2,1,1,Yes,Basic,Yes
+ECOM1170,62.0,Male,Mobile,Social Media,4,11.2,3,0,0,Yes,Gold,No
+ECOM1171,48.0,Male,Mobile,Direct,5,4.7,2,0,3,No,Basic,No
+ECOM1172,48.0,Male,Desktop,Paid Ads,3,18.6,2,0,1,Yes,Basic,No
+ECOM1173,36.0,Male,Mobile,Direct,5,4.1,2,0,2,Yes,Gold,No
+ECOM1174,26.0,Male,Desktop,Social Media,5,8.7,4,0,3,No,Gold,No
+ECOM1175,18.0,Male,Mobile,Paid Ads,5,7.9,3,1,0,No,Basic,No
+ECOM1176,34.0,Male,Desktop,Email,6,8.4,9,1,3,No,Basic,Yes
+ECOM1177,33.0,Male,Desktop,Email,4,16.6,2,1,0,Yes,Silver,No
+ECOM1178,27.0,Female,Desktop,Direct,6,6.6,4,1,3,Yes,Gold,Yes
+ECOM1179,30.0,Female,Desktop,Paid Ads,7,7.6,2,1,1,Yes,Silver,Yes
+ECOM1180,19.0,Female,Desktop,Direct,4,7.8,4,1,2,No,Basic,Yes
+ECOM1181,47.0,Female,Mobile,Paid Ads,7,23.3,2,3,1,Yes,Silver,Yes
+ECOM1182,62.0,Male,Mobile,Organic,6,13.8,5,1,1,Yes,Silver,No
+ECOM1183,51.0,Female,Mobile,Paid Ads,3,1.7,7,2,0,No,Basic,No
+ECOM1184,39.0,Female,Mobile,Email,7,4.3,3,1,1,No,Basic,No
+ECOM1185,38.0,Female,Mobile,Direct,4,7.0,5,0,4,No,Silver,Yes
+ECOM1186,32.0,Male,Mobile,Paid Ads,5,16.4,5,1,1,No,Silver,No
+ECOM1187,24.0,Female,Mobile,Organic,3,17.4,4,1,0,No,Basic,No
+ECOM1188,46.0,Male,Mobile,Organic,4,6.4,4,1,1,No,Silver,No
+ECOM1189,45.0,Male,Mobile,Organic,5,4.1,5,0,1,Yes,Silver,No
+ECOM1190,18.0,Female,Mobile,Email,7,5.7,7,1,1,No,Basic,No
+ECOM1191,37.0,Male,Desktop,Organic,14,7.2,2,1,3,Yes,Basic,Yes
+ECOM1192,31.0,Female,Desktop,Paid Ads,3,5.4,5,1,1,Yes,Basic,No
+ECOM1193,26.0,Female,Mobile,Email,5,14.7,2,0,0,No,Gold,No
+ECOM1194,51.0,Male,Mobile,Paid Ads,3,5.1,4,2,1,Yes,Basic,Yes
+ECOM1195,43.0,Male,Mobile,Organic,7,3.3,3,2,2,Yes,Silver,No
+ECOM1196,48.0,Female,Mobile,Email,6,5.6,4,0,2,No,Basic,No
+ECOM1197,52.0,Male,Desktop,Organic,5,8.2,5,2,2,No,Gold,Yes
+ECOM1198,65.0,Female,Mobile,Direct,6,14.9,5,2,2,Yes,Gold,Yes
+ECOM1199,56.0,Male,Tablet,Organic,6,,2,1,2,No,Gold,Yes
+ECOM1200,47.0,Male,Mobile,Organic,5,8.2,5,2,0,No,Silver,Yes
